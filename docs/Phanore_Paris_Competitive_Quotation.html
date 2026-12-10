@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Phanoré Paris — Competitive Launch &amp; Expand Quotation</title>
+  <title>Phanoré Paris — Simple Launch &amp; Expand Quotation</title>
   <style>
     @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600;700&display=swap');
     :root {
@@ -21,52 +21,57 @@
       background: var(--bg);
       color: var(--ink);
       font-family: 'Inter', sans-serif;
-      line-height: 1.55;
+      line-height: 1.6;
     }
     .page {
-      max-width: 960px;
-      margin: 32px auto;
+      max-width: 920px;
+      margin: 28px auto;
       background: #ffffff;
       border: 1px solid var(--border);
       border-radius: 20px;
       overflow: hidden;
-      box-shadow: 0 20px 50px rgba(59, 5, 14, 0.08);
+      box-shadow: 0 18px 45px rgba(59, 5, 14, 0.08);
     }
     .header {
       background: var(--bordeaux);
       color: #fdfbf7;
-      padding: 40px 48px;
+      padding: 36px 44px;
       border-bottom: 3px solid var(--gold);
       display: flex;
       justify-content: space-between;
       align-items: flex-end;
-      gap: 24px;
+      gap: 20px;
       flex-wrap: wrap;
     }
     .brand {
       font-family: 'Cormorant Garamond', serif;
       font-size: 36px;
-      letter-spacing: 0.14em;
+      letter-spacing: 0.12em;
       margin: 0;
     }
     .sub {
       color: var(--gold);
       font-size: 11px;
-      letter-spacing: 0.28em;
+      letter-spacing: 0.25em;
       text-transform: uppercase;
       margin-top: 4px;
     }
     .meta {
       text-align: right;
-      font-size: 12px;
-      color: rgba(253, 251, 247, 0.85);
+      font-size: 12.5px;
+      color: rgba(253, 251, 247, 0.88);
     }
-    .content { padding: 40px 48px; }
+    .content { padding: 36px 44px; }
+    .intro {
+      font-size: 15px;
+      color: var(--muted);
+      margin-top: 0;
+    }
     h2 {
       font-family: 'Cormorant Garamond', serif;
-      font-size: 28px;
+      font-size: 27px;
       color: var(--bordeaux);
-      margin: 28px 0 12px;
+      margin: 28px 0 10px;
       border-bottom: 1px solid var(--border);
       padding-bottom: 6px;
     }
@@ -74,7 +79,7 @@
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
       gap: 18px;
-      margin: 20px 0;
+      margin: 18px 0 24px;
     }
     .card {
       background: var(--surface);
@@ -90,28 +95,33 @@
       display: inline-block;
       background: var(--bordeaux);
       color: var(--gold);
-      font-size: 10px;
+      font-size: 10.5px;
       font-weight: 700;
-      letter-spacing: 0.2em;
+      letter-spacing: 0.16em;
       text-transform: uppercase;
-      padding: 4px 10px;
+      padding: 4px 12px;
       border-radius: 999px;
       margin-bottom: 10px;
     }
     .price {
       font-family: 'Cormorant Garamond', serif;
-      font-size: 38px;
+      font-size: 40px;
       font-weight: 700;
       color: var(--bordeaux);
-      margin: 4px 0;
+      margin: 2px 0;
     }
-    ul { padding-left: 18px; margin: 10px 0; font-size: 13.5px; color: var(--muted); }
+    .subnote {
+      font-size: 12.5px;
+      color: var(--muted);
+      margin-bottom: 12px;
+    }
+    ul { padding-left: 18px; margin: 8px 0 0; font-size: 13.5px; color: var(--muted); }
     li { margin-bottom: 6px; }
     table {
       width: 100%;
       border-collapse: collapse;
-      margin: 16px 0 24px;
-      font-size: 13px;
+      margin: 14px 0 22px;
+      font-size: 13.5px;
     }
     th, td {
       border: 1px solid var(--border);
@@ -135,28 +145,34 @@
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
       gap: 14px;
-      margin: 16px 0 24px;
+      margin: 14px 0 22px;
     }
     .guide-box {
       border: 1px solid var(--border);
       background: #fcf9f5;
       border-radius: 12px;
       padding: 16px;
-      font-size: 12.5px;
+      font-size: 13px;
       color: var(--muted);
     }
     .guide-box strong {
       display: block;
       color: var(--bordeaux);
-      font-size: 13px;
-      margin-bottom: 4px;
+      font-size: 13.5px;
+      margin-bottom: 5px;
     }
     .footer-note {
-      margin-top: 28px;
-      padding: 18px 22px;
+      margin-top: 24px;
+      padding: 16px 20px;
       background: var(--surface);
       border-left: 4px solid var(--gold);
       font-size: 13px;
+      color: var(--ink);
+    }
+    .tech-note {
+      margin-top: 14px;
+      font-size: 11.5px;
+      color: var(--muted);
     }
     @media print {
       body { background: #fff; }
@@ -169,149 +185,120 @@
     <div class="header">
       <div>
         <h1 class="brand">PHANORÉ PARIS</h1>
-        <div class="sub">Competitive E-Commerce Proposal · Launch &amp; Expand Stages</div>
+        <div class="sub">Website Proposal · Launch First, Expand As You Grow</div>
       </div>
       <div class="meta">
-        <div><strong>Quotation Ref:</strong> PH/2026/LE-001</div>
-        <div><strong>Date:</strong> 10 December 2026 · <strong>Validity:</strong> 30 Days</div>
-        <div><strong>Stack:</strong> Next.js, TypeScript, Tailwind, FastAPI, PostgreSQL, ImageKit, PayU</div>
+        <div><strong>Quotation No.:</strong> PH/2026/LE-001</div>
+        <div><strong>Date:</strong> 10 December 2026 · <strong>Valid for:</strong> 30 Days</div>
       </div>
     </div>
 
     <div class="content">
-      <p style="font-size:14.5px; color:#6b5345;">
-        Prepared for <strong>Phanoré Paris (phanore.com)</strong> as a clear, two-stage alternative to Quotation <code>AM/PH/2026/001</code> (₹70,000, 6–8 weeks, 5 products). Built on the exact same modern architecture while giving you a fast, affordable <strong>Launch</strong> and an optional, transparent <strong>Expand</strong> growth roadmap.
+      <p class="intro">
+        Instead of paying <strong>₹70,000</strong> and waiting <strong>6–8 weeks</strong> (the competing quote), our <strong>2-Step Plan</strong> gets your online store live in <strong>3–4 weeks for ₹55,000</strong> — and lets you add extra growth tools later only when you need them.
       </p>
 
-      <h2>Quick Pricing Overview (For Client Planning)</h2>
       <div class="cards">
         <div class="card highlight">
-          <span class="badge">Stage 1 · Launch (Core Store)</span>
+          <span class="badge">Step 1 · Launch Your Store</span>
           <div class="price">₹55,000</div>
-          <div style="font-size:12px; color:#6b5345; margin-bottom:10px;">
-            One-Time · 3–4 Weeks · Saves ₹15,000 (21%) vs Competitor
-          </div>
+          <div class="subnote">One-time fee · Ready in 3–4 weeks (Saves ₹15,000)</div>
           <ul>
-            <li>Luxury classic UI/UX aligned to phanore.com</li>
-            <li>Up to <strong>15 products</strong> + multi-shade variants</li>
-            <li>Shop, Filters, Search, Sort &amp; PDP Ritual Tabs</li>
-            <li>Customer Account, Saved Addresses &amp; Order History</li>
-            <li>PayU SHA-512 Payment Gateway &amp; Email Alerts</li>
-            <li>RBAC Admin Dashboard + ImageKit CDN Uploads</li>
-            <li>Vercel + Railway Setup + <strong>30 Days Free Warranty</strong></li>
+            <li>Luxury store design matching <strong>phanore.com</strong></li>
+            <li>Works smoothly on mobile, tablet &amp; desktop</li>
+            <li>Up to <strong>15 products</strong> with shade options &amp; photos</li>
+            <li>Shopping bag, discount codes &amp; customer accounts</li>
+            <li>Online payments via <strong>PayU</strong> (UPI, Cards, NetBanking)</li>
+            <li>Easy admin panel to manage orders &amp; stock</li>
+            <li><strong>30 days free support</strong> after launch</li>
           </ul>
         </div>
 
         <div class="card">
-          <span class="badge">Stage 2 · Expand (Growth Suite)</span>
+          <span class="badge">Step 2 · Expand (Optional)</span>
           <div class="price">₹32,000</div>
-          <div style="font-size:12px; color:#6b5345; margin-bottom:10px;">
-            Optional Bundle (Save ₹7,500) · Or Pick Modules From ₹6,500
-          </div>
+          <div class="subnote">All 5 tools bundled (or pick any one from ₹6,500)</div>
           <ul>
-            <li><strong>M1 (₹9,000):</strong> Interactive Shade Finder Quiz &amp; Photo Match</li>
-            <li><strong>M2 (₹8,500):</strong> Shiprocket / Delhivery Courier &amp; AWB Tracking</li>
-            <li><strong>M3 (₹8,000):</strong> Inner Circle Loyalty &amp; Coffret Bundle Builder</li>
-            <li><strong>M4 (₹7,500):</strong> Abandoned Cart &amp; WhatsApp Recovery Flows</li>
-            <li><strong>M5 (₹6,500):</strong> Executive Analytics &amp; GST PDF Invoices</li>
+            <li><strong>Shade Finder Quiz (₹9,000):</strong> Helps buyers pick their exact shade</li>
+            <li><strong>Auto Shipping (₹8,500):</strong> Prints courier labels &amp; sends tracking</li>
+            <li><strong>Loyalty &amp; Gift Sets (₹8,000):</strong> Points &amp; build-your-own boxes</li>
+            <li><strong>WhatsApp Reminders (₹7,500):</strong> Reminds buyers of unpaid carts</li>
+            <li><strong>Sales &amp; GST Bills (₹6,500):</strong> Auto tax invoices &amp; sales reports</li>
           </ul>
         </div>
       </div>
 
-      <h2>Basic Pricing Breakdown — Stage 1: Launch (₹55,000)</h2>
-      <p style="font-size:13px; color:#6b5345; margin-top:-4px;">
-        For clarity, below is how the ₹55,000 Launch investment is allocated across each layer of your store:
-      </p>
+      <h2>Where Your ₹55,000 Launch Fee Goes</h2>
       <table>
         <thead>
-          <tr><th>Launch Workstream</th><th>What You Get</th><th>Included Fee</th></tr>
+          <tr><th>Part of the Website</th><th>What It Does for Your Business</th><th>Cost</th></tr>
         </thead>
         <tbody>
-          <tr><td>1. Storefront UI/UX &amp; Brand Pages</td><td>Homepage, Shop, Category, Product Detail (shade swatches, ingredients, ritual), About, Contact, FAQ &amp; Policy pages</td><td>₹16,000</td></tr>
-          <tr><td>2. Cart, Checkout &amp; Customer Accounts</td><td>Slide-over bag, promo codes, registration/login, saved addresses, order history &amp; status tracking</td><td>₹11,000</td></tr>
-          <tr><td>3. Python FastAPI &amp; PostgreSQL Backend</td><td>Database schema, REST APIs, JWT auth, inventory control &amp; initial setup for up to 15 products</td><td>₹12,000</td></tr>
-          <tr><td>4. PayU, ImageKit &amp; Email Integrations</td><td>Server-side PayU SHA-512 initiation &amp; verification, ImageKit CDN setup &amp; automated order/account emails</td><td>₹8,000</td></tr>
-          <tr><td>5. RBAC Admin Dashboard &amp; Launch QA</td><td>Admin KPIs, product/category/stock/order management, technical SEO, Vercel + Railway deploy &amp; 30-day warranty</td><td>₹8,000</td></tr>
-          <tr class="total-row"><td colspan="2">Total Stage 1 — Launch Package (One-Time)</td><td>₹55,000</td></tr>
+          <tr><td><strong>1. Store Look &amp; Pages</strong></td><td>Home, Shop, Product pages (shades, ingredients, how to use), About, Contact &amp; FAQ</td><td>₹16,000</td></tr>
+          <tr><td><strong>2. Bag &amp; Customer Login</strong></td><td>Shopping bag, promo codes, customer sign-in, saved addresses &amp; order tracking</td><td>₹11,000</td></tr>
+          <tr><td><strong>3. Product &amp; Order System</strong></td><td>Secure database + setup for up to 15 products with live stock updates</td><td>₹12,000</td></tr>
+          <tr><td><strong>4. Payments, Photos &amp; Emails</strong></td><td>PayU online checkout, fast-loading photos &amp; automatic order confirmation emails</td><td>₹8,000</td></tr>
+          <tr><td><strong>5. Admin Panel &amp; Go-Live</strong></td><td>Your private dashboard to edit products &amp; orders, Google basics &amp; 30-day warranty</td><td>₹8,000</td></tr>
+          <tr class="total-row"><td colspan="2">Total Step 1 — Launch Cost (One-Time)</td><td>₹55,000</td></tr>
         </tbody>
       </table>
 
-      <h2>Basic Pricing Breakdown — Stage 2: Expand (Optional Add-Ons)</h2>
-      <p style="font-size:13px; color:#6b5345; margin-top:-4px;">
-        Stage 2 is 100% optional and can be added whenever your store is ready to scale—either one module at a time or as the discounted ₹32,000 bundle:
-      </p>
+      <h2>How You Pay (4 Easy Steps for Launch)</h2>
       <table>
         <thead>
-          <tr><th>Growth Module</th><th>Business Impact</th><th>Timeline</th><th>Standalone Price</th></tr>
+          <tr><th>When You Pay</th><th>Share</th><th>Amount</th></tr>
         </thead>
         <tbody>
-          <tr><td>M1. Interactive Shade Finder Quiz</td><td>Reduces shade returns &amp; boosts first-time buyer conversion</td><td>4–5 Days</td><td>₹9,000</td></tr>
-          <tr><td>M2. Automated Courier &amp; AWB (Shiprocket / Delhivery)</td><td>Auto-calculates shipping rates, prints labels &amp; sends tracking</td><td>4–5 Days</td><td>₹8,500</td></tr>
-          <tr><td>M3. Inner Circle Loyalty &amp; Bundle Builder</td><td>Increases repeat orders &amp; average order value (AOV)</td><td>3–4 Days</td><td>₹8,000</td></tr>
-          <tr><td>M4. Abandoned Cart &amp; WhatsApp Flows</td><td>Recovers lost checkouts via automated WhatsApp &amp; Email</td><td>3–4 Days</td><td>₹7,500</td></tr>
-          <tr><td>M5. Executive Analytics &amp; GST PDF Invoices</td><td>Automated tax invoices &amp; SKU/cohort revenue reporting</td><td>3 Days</td><td>₹6,500</td></tr>
-          <tr class="total-row"><td colspan="2">Stage 2 Complete Bundle (All 5 Modules · Save ₹7,500)</td><td>2–3 Weeks</td><td>₹32,000</td></tr>
+          <tr><td>1. To start the project</td><td>40%</td><td>₹22,000</td></tr>
+          <tr><td>2. After you approve the website design</td><td>30%</td><td>₹16,500</td></tr>
+          <tr><td>3. When checkout &amp; admin panel are ready to test</td><td>20%</td><td>₹11,000</td></tr>
+          <tr><td>4. On launch day when your store goes live</td><td>10%</td><td>₹5,500</td></tr>
         </tbody>
       </table>
+      <p style="font-size:12.5px; color:#6b5345; margin-top:-12px;">
+        <em>If you add Step 2 (Expand) later: pay 50% to start and 50% when the new tools go live.</em>
+      </p>
 
-      <h2>Estimated Monthly &amp; Ongoing Costs (Client Knowledge Guide)</h2>
+      <h2>Simple Monthly Cost Guide (Good to Know)</h2>
       <div class="guide-grid">
         <div class="guide-box">
-          <strong>Hosting &amp; Media (Third-Party Direct)</strong>
-          • Vercel Frontend: ₹0/mo (Hobby) or ~₹1,650/mo (Pro)<br />
-          • Railway API + PostgreSQL: ~₹450–₹1,200/mo<br />
-          • ImageKit CDN: ₹0/mo (Free tier up to 20GB)
+          <strong>Website &amp; Photo Hosting</strong>
+          Starts free on basic tiers; as orders grow, server hosting is roughly <strong>₹500 – ₹1,200/month</strong> paid directly to the hosting providers.
         </div>
         <div class="guide-box">
-          <strong>Payments &amp; Domain (Third-Party Direct)</strong>
-          • PayU Gateway: ~2% + GST per transaction (no setup fee)<br />
-          • Domain (phanore.com): ~₹1,000–₹1,200 / year<br />
-          • Transactional Email (Resend/SMTP): ₹0/mo starter tier
+          <strong>Payments &amp; Domain Name</strong>
+          PayU charges roughly <strong>2% per successful order</strong> (no monthly fee). Your domain (phanore.com) costs ~<strong>₹1,000/year</strong>.
         </div>
         <div class="guide-box">
-          <strong>Optional Care &amp; Support Retainer</strong>
-          • Launch Warranty: <strong>₹0 for first 30 days</strong><br />
-          • Ongoing Retainer: <strong>₹3,500 / month</strong> (vs. ₹5,000 competitor)<br />
-          • Includes uptime checks, backups &amp; <strong>4 hrs/mo</strong> updates
+          <strong>Optional Monthly Help</strong>
+          First 30 days are <strong>Free</strong>. After that, optional care is <strong>₹3,500/month</strong> (includes backups &amp; 4 hrs of updates — competitor charges ₹5,000).
         </div>
       </div>
 
-      <h2>Payment Schedule</h2>
-      <table>
-        <thead>
-          <tr><th>Stage / Milestone</th><th>Share</th><th>Amount</th></tr>
-        </thead>
-        <tbody>
-          <tr><td>Stage 1 — 1. Project Confirmation &amp; Kickoff</td><td>40%</td><td>₹22,000</td></tr>
-          <tr><td>Stage 1 — 2. Storefront Design &amp; Product Catalogue Approval</td><td>30%</td><td>₹16,500</td></tr>
-          <tr><td>Stage 1 — 3. FastAPI Backend, PayU &amp; Admin Dashboard on Staging</td><td>20%</td><td>₹11,000</td></tr>
-          <tr><td>Stage 1 — 4. Final QA, Handover &amp; Production Launch</td><td>10%</td><td>₹5,500</td></tr>
-          <tr><td>Stage 2 (When Opted) — 50% Kickoff / 50% Go-Live</td><td>50% + 50%</td><td>₹16,000 + ₹16,000</td></tr>
-        </tbody>
-      </table>
-
-      <h2>Head-to-Head Comparison vs. Adswise Marketing (AM/PH/2026/001)</h2>
+      <h2>Quick Comparison vs. Competing Quote</h2>
       <table>
         <thead>
           <tr>
-            <th>Criteria</th>
-            <th>Competitor Quote</th>
-            <th>Our Stage 1 (Launch)</th>
-            <th>Stage 1 + Stage 2 (Launch &amp; Expand)</th>
+            <th>What Matters Most</th>
+            <th>Competing Quote</th>
+            <th>Our Launch Plan</th>
+            <th>Launch + Expand Bundle</th>
           </tr>
         </thead>
         <tbody>
-          <tr><td>One-Time Fee</td><td>₹70,000</td><td><strong>₹55,000</strong></td><td><strong>₹87,000</strong></td></tr>
-          <tr><td>Timeline</td><td>6–8 Weeks</td><td><strong>3–4 Weeks</strong></td><td>5–7 Weeks Total</td></tr>
-          <tr><td>Initial Products</td><td>Up to 5 products</td><td><strong>Up to 15 products</strong></td><td>Unlimited + Bundles</td></tr>
-          <tr><td>Tech Stack</td><td>Next.js + FastAPI + PG + PayU + ImageKit</td><td><strong>Identical Stack</strong></td><td><strong>Identical Stack + Growth APIs</strong></td></tr>
-          <tr><td>Post-Launch Warranty</td><td>Paid under ₹5,000/mo</td><td><strong>30 Days Free Included</strong></td><td><strong>30 Days Free Included</strong></td></tr>
-          <tr><td>Optional Maintenance</td><td>₹5,000/mo (2 hrs updates)</td><td><strong>₹3,500/mo (4 hrs updates)</strong></td><td><strong>₹3,500/mo (4 hrs updates)</strong></td></tr>
+          <tr><td>Price</td><td>₹70,000</td><td><strong>₹55,000</strong> (Save ₹15,000)</td><td><strong>₹87,000</strong></td></tr>
+          <tr><td>Time to Go Live</td><td>6–8 Weeks</td><td><strong>3–4 Weeks</strong> (2× faster)</td><td>5–7 Weeks Total</td></tr>
+          <tr><td>Products Included</td><td>Up to 5 products</td><td><strong>Up to 15 products</strong></td><td>Unlimited + Bundles</td></tr>
+          <tr><td>Free Support After Launch</td><td>Not included</td><td><strong>30 Days Free</strong></td><td><strong>30 Days Free</strong></td></tr>
+          <tr><td>Optional Monthly Support</td><td>₹5,000/mo (2 hrs)</td><td><strong>₹3,500/mo (4 hrs)</strong></td><td><strong>₹3,500/mo (4 hrs)</strong></td></tr>
         </tbody>
       </table>
 
       <div class="footer-note">
-        <strong>Client Ownership Guarantee:</strong> All Vercel, Railway, ImageKit, PayU, and domain accounts remain 100% under Phanoré Paris ownership, with full Git source code handover at Stage 1 completion. Taxes (GST), if applicable, are billed extra against a valid invoice.
+        <strong>You Own Everything 100%:</strong> All source code, your domain, hosting, and PayU merchant account stay completely in Phanoré Paris’s name. Taxes (GST), if applicable, are billed extra.
+      </div>
+      <div class="tech-note">
+        <strong>Technology Used (Same Modern Stack as Competing Quote):</strong> Next.js, TypeScript, Tailwind CSS, Python FastAPI, PostgreSQL, ImageKit, PayU, deployed on Vercel &amp; Railway.
       </div>
     </div>
   </div>
