@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 760" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FDFBF7"/>
+      <stop offset="100%" stop-color="#F3EAE0"/>
+    </linearGradient>
+    <linearGradient id="box" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4A0A15"/>
+      <stop offset="100%" stop-color="#2B040B"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#AF8524"/>
+      <stop offset="48%" stop-color="#F2DA8A"/>
+      <stop offset="100%" stop-color="#9A721C"/>
+    </linearGradient>
+    <radialGradient id="shadow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#2D0A10" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#2D0A10" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="760" fill="url(#bg)"/>
+  <ellipse cx="300" cy="638" rx="220" ry="26" fill="url(#shadow)"/>
+  <!-- Coffret Box -->
+  <rect x="96" y="210" width="408" height="416" rx="16" fill="url(#box)" stroke="#D4AF37" stroke-width="2"/>
+  <rect x="116" y="230" width="368" height="376" rx="10" fill="none" stroke="#D4AF37" stroke-opacity="0.55" stroke-width="1"/>
+  <!-- Gold Ribbon Accent -->
+  <rect x="96" y="310" width="408" height="10" fill="url(#gold)"/>
+  <!-- Embossed Crest -->
+  <circle cx="300" cy="410" r="56" fill="none" stroke="url(#gold)" stroke-width="1.5"/>
+  <text x="300" y="405" text-anchor="middle" font-family="Georgia, serif" font-size="22" letter-spacing="5" fill="#F2DA8A">PHANORÉ</text>
+  <text x="300" y="427" text-anchor="middle" font-family="sans-serif" font-size="9" letter-spacing="4" fill="#D4AF37">PARIS</text>
+  <text x="300" y="520" text-anchor="middle" font-family="Georgia, serif" font-size="16" letter-spacing="2" fill="#FDFBF7">THE VELVET GLOW COFFRET</text>
+  <text x="300" y="546" text-anchor="middle" font-family="sans-serif" font-size="9.5" letter-spacing="3" fill="#D4AF37">THREE-STEP COUTURE RITUAL</text>
+</svg>

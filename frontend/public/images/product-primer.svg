@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 760" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FDFBF7"/>
+      <stop offset="100%" stop-color="#F5EDE4"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FCEFE9" stop-opacity="0.95"/>
+      <stop offset="50%" stop-color="#EED1C6" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#DFB4A4" stop-opacity="0.9"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#B68A28"/>
+      <stop offset="40%" stop-color="#E8CE7A"/>
+      <stop offset="70%" stop-color="#D4AF37"/>
+      <stop offset="100%" stop-color="#9A721C"/>
+    </linearGradient>
+    <radialGradient id="shadow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#2D0A10" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#2D0A10" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="760" fill="url(#bg)"/>
+  <ellipse cx="300" cy="642" rx="145" ry="22" fill="url(#shadow)"/>
+  <!-- Pedestal -->
+  <rect x="140" y="638" width="320" height="44" rx="4" fill="#EFE4D8"/>
+  <rect x="140" y="638" width="320" height="3" fill="#D4AF37" fill-opacity="0.45"/>
+  <!-- Glass Mist Bottle -->
+  <rect x="208" y="245" width="184" height="388" rx="22" fill="url(#glass)" stroke="#D4AF37" stroke-opacity="0.4" stroke-width="1.5"/>
+  <rect x="220" y="260" width="160" height="358" rx="14" fill="#FFFFFF" fill-opacity="0.22"/>
+  <!-- Inner Straw -->
+  <line x1="300" y1="245" x2="300" y2="615" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="3"/>
+  <!-- Label -->
+  <rect x="234" y="340" width="132" height="190" rx="4" fill="#FDFBF7" fill-opacity="0.92" stroke="#D4AF37" stroke-width="1.2"/>
+  <rect x="241" y="347" width="118" height="176" rx="2" fill="none" stroke="#3B050E" stroke-opacity="0.18" stroke-width="0.8"/>
+  <text x="300" y="392" text-anchor="middle" font-family="Georgia, serif" font-size="18" letter-spacing="4" fill="#3B050E">PHANORÉ</text>
+  <text x="300" y="410" text-anchor="middle" font-family="sans-serif" font-size="8" letter-spacing="3.5" fill="#6B5345">PARIS</text>
+  <line x1="272" y1="426" x2="328" y2="426" stroke="#D4AF37" stroke-width="1"/>
+  <text x="300" y="454" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#2D0A10">Luminous Glow</text>
+  <text x="300" y="474" text-anchor="middle" font-family="sans-serif" font-size="9" letter-spacing="1.5" fill="#6B5345">SETTING &amp; PRIMER</text>
+  <text x="300" y="505" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#8C7365">100 ML • 3.4 FL OZ</text>
+  <!-- Neck & Atomizer -->
+  <rect x="272" y="216" width="56" height="30" rx="3" fill="url(#gold)"/>
+  <rect x="262" y="142" width="76" height="74" rx="10" fill="url(#gold)"/>
+  <rect x="262" y="142" width="76" height="12" rx="4" fill="#3B050E"/>
+  <circle cx="300" cy="178" r="7" fill="#3B050E"/>
+  <circle cx="300" cy="178" r="2.5" fill="#D4AF37"/>
+  <!-- Shimmer highlights -->
+  <path d="M226 275 L226 600" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="6" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 720" fill="none">
+  <rect width="600" height="720" fill="#F6F5F2"/>
+  <rect x="110" y="170" width="380" height="380" fill="#0D0D0D"/>
+  <rect x="140" y="200" width="320" height="320" fill="none" stroke="#9E9A93" stroke-width="1"/>
+  <text x="300" y="345" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="40" letter-spacing="8" fill="#F6F5F2">N°00</text>
+  <text x="300" y="388" text-anchor="middle" font-family="monospace" font-size="11" letter-spacing="4" fill="#9E9A93">THE MONOLITH EDIT</text>
+</svg>

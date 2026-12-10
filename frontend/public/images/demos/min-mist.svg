@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 720" fill="none">
+  <rect width="600" height="720" fill="#EFECE6"/>
+  <circle cx="300" cy="360" r="190" stroke="#0D0D0D" stroke-opacity="0.12" stroke-width="1"/>
+  <rect x="220" y="220" width="160" height="350" rx="80" fill="#FFFFFF" stroke="#0D0D0D" stroke-width="1.5"/>
+  <rect x="268" y="130" width="64" height="90" fill="#9E9A93"/>
+  <text x="300" y="385" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="22" letter-spacing="6" fill="#0D0D0D">N°02</text>
+  <text x="300" y="416" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" letter-spacing="3" fill="#666666">CRYO-PEPTIDE</text>
+</svg>

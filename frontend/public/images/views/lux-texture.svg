@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 720" fill="none">
+  <rect width="600" height="720" fill="#FDFBF7"/>
+  <path d="M130 470 C150 280, 260 190, 390 210 C490 225, 515 350, 440 440 C380 510, 220 560, 130 470 Z" fill="#C8956B" fill-opacity="0.9"/>
+  <path d="M180 430 C210 310, 310 250, 410 275" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="18" stroke-linecap="round"/>
+  <circle cx="305" cy="545" r="34" fill="#C8956B"/>
+  <text x="300" y="650" text-anchor="middle" font-family="Georgia, serif" font-size="16" letter-spacing="4" fill="#3B050E">SILK PIGMENT TEXTURE</text>
+</svg>

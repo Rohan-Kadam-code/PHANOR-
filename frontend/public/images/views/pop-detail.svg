@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 720" fill="none">
+  <rect width="600" height="720" fill="#E8FF3B"/>
+  <rect x="175" y="135" width="250" height="445" rx="34" fill="#FFFDF5" stroke="#111111" stroke-width="6"/>
+  <rect x="220" y="210" width="160" height="295" rx="22" fill="#FF3B5C" stroke="#111111" stroke-width="5"/>
+  <rect x="220" y="160" width="160" height="55" rx="14" fill="#1D39FF" stroke="#111111" stroke-width="5"/>
+  <text x="300" y="645" text-anchor="middle" font-family="Arial Black, sans-serif" font-size="16" fill="#111111">STUDIO SILHOUETTE</text>
+</svg>

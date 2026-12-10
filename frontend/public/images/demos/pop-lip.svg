@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 720" fill="none">
+  <rect width="600" height="720" fill="#E8FF3B"/>
+  <rect x="60" y="60" width="480" height="600" rx="36" fill="#FFFDF5" stroke="#111111" stroke-width="6"/>
+  <rect x="235" y="250" width="130" height="295" rx="24" fill="#FF3B5C" stroke="#111111" stroke-width="6"/>
+  <rect x="248" y="270" width="22" height="240" rx="11" fill="#FFFFFF" fill-opacity="0.4"/>
+  <rect x="225" y="135" width="150" height="125" rx="18" fill="#111111" stroke="#111111" stroke-width="5"/>
+  <rect x="242" y="152" width="116" height="24" rx="8" fill="#E8FF3B"/>
+  <text x="300" y="410" text-anchor="middle" font-family="Arial Black, sans-serif" font-size="18" fill="#FFFDF5">YUZU</text>
+  <text x="300" y="434" text-anchor="middle" font-family="Arial, sans-serif" font-weight="800" font-size="11" fill="#E8FF3B">PEPTIDE GLAZE</text>
+  <polygon points="440,120 460,165 508,165 470,192 484,238 440,210 396,238 410,192 372,165 420,165" fill="#1D39FF" stroke="#111111" stroke-width="4"/>
+</svg>

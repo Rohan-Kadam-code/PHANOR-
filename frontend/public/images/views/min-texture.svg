@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 720" fill="none">
+  <rect width="600" height="720" fill="#F6F5F2"/>
+  <circle cx="300" cy="340" r="155" fill="#DFCEBC"/>
+  <circle cx="300" cy="340" r="185" stroke="#0D0D0D" stroke-opacity="0.2" stroke-width="1"/>
+  <text x="300" y="635" text-anchor="middle" font-family="monospace" font-size="12" letter-spacing="4" fill="#0D0D0D">BIO-FERMENT SWATCH</text>
+</svg>

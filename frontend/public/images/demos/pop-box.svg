@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 720" fill="none">
+  <rect width="600" height="720" fill="#FFFDF5"/>
+  <rect x="100" y="160" width="400" height="410" rx="28" fill="#1D39FF" stroke="#111111" stroke-width="7"/>
+  <rect x="128" y="188" width="344" height="354" rx="18" fill="#E8FF3B" stroke="#111111" stroke-width="5"/>
+  <rect x="155" y="255" width="290" height="220" rx="16" fill="#FF3B5C" stroke="#111111" stroke-width="5"/>
+  <text x="300" y="345" text-anchor="middle" font-family="Arial Black, sans-serif" font-size="30" fill="#FFFDF5">POP! BOX</text>
+  <text x="300" y="385" text-anchor="middle" font-family="Arial, sans-serif" font-weight="800" font-size="14" fill="#E8FF3B">4-PIECE DROP KIT</text>
+  <text x="300" y="425" text-anchor="middle" font-family="Arial, sans-serif" font-weight="800" font-size="12" fill="#111111">LIMITED EDITION</text>
+</svg>

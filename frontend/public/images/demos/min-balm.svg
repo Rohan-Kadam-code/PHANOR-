@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 720" fill="none">
+  <rect width="600" height="720" fill="#F2F0EB"/>
+  <rect x="242" y="260" width="116" height="310" fill="#1C1C1C"/>
+  <rect x="242" y="150" width="116" height="110" fill="#9E9A93"/>
+  <rect x="260" y="340" width="80" height="130" fill="#F6F5F2"/>
+  <text x="300" y="408" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="18" letter-spacing="4" fill="#0D0D0D">N°04</text>
+  <text x="300" y="432" text-anchor="middle" font-family="monospace" font-size="9" fill="#555555">CERAMIDE</text>
+</svg>

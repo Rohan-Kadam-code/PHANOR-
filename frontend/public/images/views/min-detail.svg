@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 720" fill="none">
+  <rect width="600" height="720" fill="#EFECE6"/>
+  <rect x="220" y="140" width="160" height="420" fill="#FFFFFF" stroke="#0D0D0D" stroke-width="1.5"/>
+  <rect x="240" y="215" width="120" height="310" fill="#DFCEBC"/>
+  <rect x="240" y="140" width="120" height="75" fill="#0D0D0D"/>
+  <text x="300" y="635" text-anchor="middle" font-family="monospace" font-size="12" letter-spacing="4" fill="#0D0D0D">ARCHITECTURAL PROFILE</text>
+</svg>

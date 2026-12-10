@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 720" fill="none">
+  <rect width="600" height="720" fill="#F6F5F2"/>
+  <rect x="210" y="205" width="180" height="370" rx="4" fill="#E8E4DC" stroke="#0D0D0D" stroke-width="1.5"/>
+  <rect x="242" y="125" width="116" height="80" fill="#0D0D0D"/>
+  <line x1="210" y1="305" x2="390" y2="305" stroke="#0D0D0D" stroke-width="1"/>
+  <text x="300" y="375" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="22" letter-spacing="6" fill="#0D0D0D">N°01</text>
+  <text x="300" y="408" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" letter-spacing="3" fill="#555555">MINERAL VEIL</text>
+  <text x="300" y="535" text-anchor="middle" font-family="monospace" font-size="10" fill="#777777">30 ML / BIO-FERMENT</text>
+</svg>

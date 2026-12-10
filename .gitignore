@@ -1,0 +1,24 @@
+# Dependencies & Virtual Environments
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Next.js Build & Cache
+.next/
+.next-verify/
+out/
+next-env.d.ts
+
+# Environment Secrets (keep .env.example)
+.env
+.env.local
+.env.*.local
+
+# Uploaded User Media & Logs
+frontend/public/uploads/
+*.log
+.DS_Store
+Thumbs.db
