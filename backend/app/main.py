@@ -73,4 +73,4 @@ app.include_router(engagement.router)
 
 @app.get("/health")
 def health_check():
-    return {"status": "ok", "service": "phanore-paris-modular-api", "demos": ["lux1", "pop1", "kinetic1", "heritage1"]}
+    return {"status": "ok", "service": "phanore-paris-modular-api", "demos": ["lux1", "pop1", "kinetic1", "heritage1", "futuristic1"]}

@@ -17,6 +17,7 @@ export default function CartDrawer() {
   const isPop = demoId === "pop1";
   const isKinetic = demoId === "kinetic1";
   const isBotanica = demoId === "heritage1";
+  const isFuturistic = demoId === "futuristic1";
 
   const freeShippingThreshold = 2500;
   const remainingForFreeShipping = Math.max(0, freeShippingThreshold - subtotal);
@@ -37,6 +38,8 @@ export default function CartDrawer() {
             ? "bg-[#F6F5F2] border-l border-[#0D0D0D]/20 text-[#0D0D0D]"
             : isBotanica
             ? "bg-[#FBF9F4] border-l border-[#E2DDD2] text-[#19241E]"
+            : isFuturistic
+            ? "bg-[#0D111C] border-l border-[#00E5FF]/35 text-[#F4F7FB]"
             : "bg-[#FDFBF7] border-l border-[#EAE0D5] text-[#2D0A10]"
         }`}
       >

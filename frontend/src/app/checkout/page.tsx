@@ -28,6 +28,8 @@ const FALLBACK_PROMOS: Record<string, number> = {
   ZERO20: 0.2,
   BOTANICA15: 0.15,
   GLOW20: 0.2,
+  FUTURE20: 0.2,
+  NEO15: 0.15,
 };
 
 export default function CheckoutPage() {

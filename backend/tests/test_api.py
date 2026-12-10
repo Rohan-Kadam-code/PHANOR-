@@ -17,7 +17,7 @@ def test_health_and_demos_registry(client: TestClient):
     demos = client.get("/api/v1/demos")
     assert demos.status_code == 200
     ids = [d["id"] for d in demos.json()]
-    assert set(ids) == {"lux1", "pop1", "kinetic1", "heritage1"}
+    assert set(ids) == {"lux1", "pop1", "kinetic1", "heritage1", "futuristic1"}
 
 
 def test_multi_demo_catalog_isolation(client: TestClient):
@@ -25,13 +25,15 @@ def test_multi_demo_catalog_isolation(client: TestClient):
     pop_prods = client.get("/api/v1/products", headers={"X-Demo-Id": "pop1"}).json()
     min_prods = client.get("/api/v1/products", headers={"X-Demo-Id": "kinetic1"}).json()
     bot_prods = client.get("/api/v1/products", headers={"X-Demo-Id": "heritage1"}).json()
+    fut_prods = client.get("/api/v1/products", headers={"X-Demo-Id": "futuristic1"}).json()
 
     assert len(lux_prods) >= 5
     assert len(pop_prods) >= 5
     assert len(min_prods) >= 5
     assert len(bot_prods) >= 5
+    assert len(fut_prods) >= 5
 
-    for p in lux_prods + pop_prods + min_prods + bot_prods:
+    for p in lux_prods + pop_prods + min_prods + bot_prods + fut_prods:
         assert len(p["images"]) == 4
 
     assert lux_prods[0]["slug"] != pop_prods[0]["slug"]

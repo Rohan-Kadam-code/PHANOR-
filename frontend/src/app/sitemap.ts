@@ -8,6 +8,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/demos/pop",
     "/demos/minimal",
     "/demos/botanica",
+    "/demos/atelier-3d",
     "/shop",
     "/about",
     "/contact",

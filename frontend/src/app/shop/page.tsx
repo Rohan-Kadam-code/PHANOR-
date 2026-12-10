@@ -15,6 +15,7 @@ function ShopContent() {
   const isPop = demoId === "pop1";
   const isKinetic = demoId === "kinetic1";
   const isBotanica = demoId === "heritage1";
+  const isFuturistic = demoId === "futuristic1";
 
   const initialCategory = searchParams.get("category") || "all";
   const initialSearch = searchParams.get("search") || "";
@@ -74,6 +75,8 @@ function ShopContent() {
           ? "bg-[#F6F5F2] text-[#0D0D0D]"
           : isBotanica
           ? "bg-[#FBF9F4] text-[#19241E]"
+          : isFuturistic
+          ? "bg-[#07090F] text-[#F4F7FB]"
           : ""
       }`}
     >

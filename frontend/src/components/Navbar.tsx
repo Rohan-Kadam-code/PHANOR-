@@ -21,6 +21,7 @@ export default function Navbar() {
   const isPop = demoId === "pop1";
   const isKinetic = demoId === "kinetic1";
   const isBotanica = demoId === "heritage1";
+  const isFuturistic = demoId === "futuristic1";
 
   const homeHref =
     demoId === "pop1"
@@ -29,6 +30,8 @@ export default function Navbar() {
       ? "/demos/minimal"
       : demoId === "heritage1"
       ? "/demos/botanica"
+      : demoId === "futuristic1"
+      ? "/demos/atelier-3d"
       : "/";
 
   const navLinks = [
@@ -59,6 +62,8 @@ export default function Navbar() {
           ? "bg-[#F6F5F2]/95 border-[#0D0D0D]/15"
           : isBotanica
           ? "bg-[#FBF9F4]/95 border-[#E2DDD2]"
+          : isFuturistic
+          ? "bg-[#07090F]/95 border-white/15 text-[#F4F7FB]"
           : "bg-[#FDFBF7]/92 border-[#EAE0D5]"
       }`}
     >
@@ -71,6 +76,8 @@ export default function Navbar() {
             ? "bg-[#0D0D0D] text-[#F6F5F2]"
             : isBotanica
             ? "bg-[#1E3A2F] text-[#FBF9F4]"
+            : isFuturistic
+            ? "bg-[#00E5FF] text-[#07090F] font-bold"
             : "bg-[#3B050E] text-[#FDFBF7]"
         }`}
       >
@@ -81,7 +88,7 @@ export default function Navbar() {
       <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
         {/* Brand Mark */}
         <Link href={homeHref} className="flex items-center gap-3 group shrink-0">
-          {!isKinetic && !isPop && !isBotanica && (
+          {!isKinetic && !isPop && !isBotanica && !isFuturistic && (
             <img
               src="/images/phanore-logo.png"
               alt="Phanore Paris"
@@ -97,18 +104,26 @@ export default function Navbar() {
                   ? "font-mono text-[#0D0D0D] tracking-[0.28em]"
                   : isBotanica
                   ? "font-editorial text-[#1E3A2F]"
+                  : isFuturistic
+                  ? "font-mono text-[#F4F7FB] tracking-[0.18em]"
                   : "font-editorial text-[#3B050E]"
               }`}
             >
               {demoMeta?.brand_title || "PHANORÉ"}
             </span>
-            <span className="text-[9px] tracking-[0.32em] uppercase text-[#6B5345] mt-0.5">
+            <span
+              className={`text-[9px] tracking-[0.32em] uppercase mt-0.5 ${
+                isFuturistic ? "text-[#00E5FF]" : "text-[#6B5345]"
+              }`}
+            >
               {isPop
                 ? "Dopamine Beauty"
                 : isKinetic
                 ? "Kinetic Minimalism"
                 : isBotanica
                 ? "Clean Botanical Apothecary"
+                : isFuturistic
+                ? "2030 Interactive Flagship"
                 : "Paris • Haute Beauté"}
             </span>
           </div>
@@ -197,6 +212,8 @@ export default function Navbar() {
                 ? "rounded-none bg-[#0D0D0D] text-[#F6F5F2]"
                 : isBotanica
                 ? "rounded-full bg-[#1E3A2F] text-[#FBF9F4]"
+                : isFuturistic
+                ? "rounded-full bg-[#00E5FF] text-[#07090F]"
                 : "rounded-full bg-[#3B050E] text-[#FDFBF7] shadow-sm"
             }`}
           >
