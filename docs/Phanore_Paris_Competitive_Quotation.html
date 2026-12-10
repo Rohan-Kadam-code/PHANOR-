@@ -126,6 +126,31 @@
       text-transform: uppercase;
     }
     tr:nth-child(even) td { background: #fcf9f5; }
+    .total-row td {
+      background: var(--surface) !important;
+      font-weight: 700;
+      color: var(--bordeaux);
+    }
+    .guide-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 14px;
+      margin: 16px 0 24px;
+    }
+    .guide-box {
+      border: 1px solid var(--border);
+      background: #fcf9f5;
+      border-radius: 12px;
+      padding: 16px;
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+    .guide-box strong {
+      display: block;
+      color: var(--bordeaux);
+      font-size: 13px;
+      margin-bottom: 4px;
+    }
     .footer-note {
       margin-top: 28px;
       padding: 18px 22px;
@@ -155,32 +180,33 @@
 
     <div class="content">
       <p style="font-size:14.5px; color:#6b5345;">
-        Prepared for <strong>Phanoré Paris (phanore.com)</strong> as a strategic, higher-value alternative to Quotation <code>AM/PH/2026/001</code> (₹70,000, 6–8 weeks, 5 products). Uses the exact same modern full-stack architecture while launching faster, scaling further, and reducing initial capital outlay.
+        Prepared for <strong>Phanoré Paris (phanore.com)</strong> as a clear, two-stage alternative to Quotation <code>AM/PH/2026/001</code> (₹70,000, 6–8 weeks, 5 products). Built on the exact same modern architecture while giving you a fast, affordable <strong>Launch</strong> and an optional, transparent <strong>Expand</strong> growth roadmap.
       </p>
 
+      <h2>Quick Pricing Overview (For Client Planning)</h2>
       <div class="cards">
         <div class="card highlight">
-          <span class="badge">Stage 1 · Launch</span>
+          <span class="badge">Stage 1 · Launch (Core Store)</span>
           <div class="price">₹55,000</div>
           <div style="font-size:12px; color:#6b5345; margin-bottom:10px;">
-            3–4 Weeks · Saves ₹15,000 (21%) vs Competitor
+            One-Time · 3–4 Weeks · Saves ₹15,000 (21%) vs Competitor
           </div>
           <ul>
             <li>Luxury classic UI/UX aligned to phanore.com</li>
             <li>Up to <strong>15 products</strong> + multi-shade variants</li>
-            <li>Full Shop, Filter, Search, Sort &amp; PDP Ritual Tabs</li>
+            <li>Shop, Filters, Search, Sort &amp; PDP Ritual Tabs</li>
             <li>Customer Account, Saved Addresses &amp; Order History</li>
             <li>PayU SHA-512 Payment Gateway &amp; Email Alerts</li>
             <li>RBAC Admin Dashboard + ImageKit CDN Uploads</li>
-            <li>Vercel + Railway Deployment + <strong>30 Days Free Warranty</strong></li>
+            <li>Vercel + Railway Setup + <strong>30 Days Free Warranty</strong></li>
           </ul>
         </div>
 
         <div class="card">
-          <span class="badge">Stage 2 · Expand</span>
+          <span class="badge">Stage 2 · Expand (Growth Suite)</span>
           <div class="price">₹32,000</div>
           <div style="font-size:12px; color:#6b5345; margin-bottom:10px;">
-            2–3 Weeks Post-Launch · Bundled Growth Suite (or Modular)
+            Optional Bundle (Save ₹7,500) · Or Pick Modules From ₹6,500
           </div>
           <ul>
             <li><strong>M1 (₹9,000):</strong> Interactive Shade Finder Quiz &amp; Photo Match</li>
@@ -192,16 +218,75 @@
         </div>
       </div>
 
-      <h2>Stage 1 Payment Milestones (₹55,000)</h2>
+      <h2>Basic Pricing Breakdown — Stage 1: Launch (₹55,000)</h2>
+      <p style="font-size:13px; color:#6b5345; margin-top:-4px;">
+        For clarity, below is how the ₹55,000 Launch investment is allocated across each layer of your store:
+      </p>
       <table>
         <thead>
-          <tr><th>Milestone</th><th>Share</th><th>Amount</th></tr>
+          <tr><th>Launch Workstream</th><th>What You Get</th><th>Included Fee</th></tr>
         </thead>
         <tbody>
-          <tr><td>1. Project Confirmation &amp; Architecture Kickoff</td><td>40%</td><td>₹22,000</td></tr>
-          <tr><td>2. Storefront Design &amp; Product Catalogue Approval</td><td>30%</td><td>₹16,500</td></tr>
-          <tr><td>3. FastAPI Backend, PayU &amp; Admin Dashboard on Staging</td><td>20%</td><td>₹11,000</td></tr>
-          <tr><td>4. Final QA, Handover &amp; Production Launch</td><td>10%</td><td>₹5,500</td></tr>
+          <tr><td>1. Storefront UI/UX &amp; Brand Pages</td><td>Homepage, Shop, Category, Product Detail (shade swatches, ingredients, ritual), About, Contact, FAQ &amp; Policy pages</td><td>₹16,000</td></tr>
+          <tr><td>2. Cart, Checkout &amp; Customer Accounts</td><td>Slide-over bag, promo codes, registration/login, saved addresses, order history &amp; status tracking</td><td>₹11,000</td></tr>
+          <tr><td>3. Python FastAPI &amp; PostgreSQL Backend</td><td>Database schema, REST APIs, JWT auth, inventory control &amp; initial setup for up to 15 products</td><td>₹12,000</td></tr>
+          <tr><td>4. PayU, ImageKit &amp; Email Integrations</td><td>Server-side PayU SHA-512 initiation &amp; verification, ImageKit CDN setup &amp; automated order/account emails</td><td>₹8,000</td></tr>
+          <tr><td>5. RBAC Admin Dashboard &amp; Launch QA</td><td>Admin KPIs, product/category/stock/order management, technical SEO, Vercel + Railway deploy &amp; 30-day warranty</td><td>₹8,000</td></tr>
+          <tr class="total-row"><td colspan="2">Total Stage 1 — Launch Package (One-Time)</td><td>₹55,000</td></tr>
+        </tbody>
+      </table>
+
+      <h2>Basic Pricing Breakdown — Stage 2: Expand (Optional Add-Ons)</h2>
+      <p style="font-size:13px; color:#6b5345; margin-top:-4px;">
+        Stage 2 is 100% optional and can be added whenever your store is ready to scale—either one module at a time or as the discounted ₹32,000 bundle:
+      </p>
+      <table>
+        <thead>
+          <tr><th>Growth Module</th><th>Business Impact</th><th>Timeline</th><th>Standalone Price</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>M1. Interactive Shade Finder Quiz</td><td>Reduces shade returns &amp; boosts first-time buyer conversion</td><td>4–5 Days</td><td>₹9,000</td></tr>
+          <tr><td>M2. Automated Courier &amp; AWB (Shiprocket / Delhivery)</td><td>Auto-calculates shipping rates, prints labels &amp; sends tracking</td><td>4–5 Days</td><td>₹8,500</td></tr>
+          <tr><td>M3. Inner Circle Loyalty &amp; Bundle Builder</td><td>Increases repeat orders &amp; average order value (AOV)</td><td>3–4 Days</td><td>₹8,000</td></tr>
+          <tr><td>M4. Abandoned Cart &amp; WhatsApp Flows</td><td>Recovers lost checkouts via automated WhatsApp &amp; Email</td><td>3–4 Days</td><td>₹7,500</td></tr>
+          <tr><td>M5. Executive Analytics &amp; GST PDF Invoices</td><td>Automated tax invoices &amp; SKU/cohort revenue reporting</td><td>3 Days</td><td>₹6,500</td></tr>
+          <tr class="total-row"><td colspan="2">Stage 2 Complete Bundle (All 5 Modules · Save ₹7,500)</td><td>2–3 Weeks</td><td>₹32,000</td></tr>
+        </tbody>
+      </table>
+
+      <h2>Estimated Monthly &amp; Ongoing Costs (Client Knowledge Guide)</h2>
+      <div class="guide-grid">
+        <div class="guide-box">
+          <strong>Hosting &amp; Media (Third-Party Direct)</strong>
+          • Vercel Frontend: ₹0/mo (Hobby) or ~₹1,650/mo (Pro)<br />
+          • Railway API + PostgreSQL: ~₹450–₹1,200/mo<br />
+          • ImageKit CDN: ₹0/mo (Free tier up to 20GB)
+        </div>
+        <div class="guide-box">
+          <strong>Payments &amp; Domain (Third-Party Direct)</strong>
+          • PayU Gateway: ~2% + GST per transaction (no setup fee)<br />
+          • Domain (phanore.com): ~₹1,000–₹1,200 / year<br />
+          • Transactional Email (Resend/SMTP): ₹0/mo starter tier
+        </div>
+        <div class="guide-box">
+          <strong>Optional Care &amp; Support Retainer</strong>
+          • Launch Warranty: <strong>₹0 for first 30 days</strong><br />
+          • Ongoing Retainer: <strong>₹3,500 / month</strong> (vs. ₹5,000 competitor)<br />
+          • Includes uptime checks, backups &amp; <strong>4 hrs/mo</strong> updates
+        </div>
+      </div>
+
+      <h2>Payment Schedule</h2>
+      <table>
+        <thead>
+          <tr><th>Stage / Milestone</th><th>Share</th><th>Amount</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Stage 1 — 1. Project Confirmation &amp; Kickoff</td><td>40%</td><td>₹22,000</td></tr>
+          <tr><td>Stage 1 — 2. Storefront Design &amp; Product Catalogue Approval</td><td>30%</td><td>₹16,500</td></tr>
+          <tr><td>Stage 1 — 3. FastAPI Backend, PayU &amp; Admin Dashboard on Staging</td><td>20%</td><td>₹11,000</td></tr>
+          <tr><td>Stage 1 — 4. Final QA, Handover &amp; Production Launch</td><td>10%</td><td>₹5,500</td></tr>
+          <tr><td>Stage 2 (When Opted) — 50% Kickoff / 50% Go-Live</td><td>50% + 50%</td><td>₹16,000 + ₹16,000</td></tr>
         </tbody>
       </table>
 
@@ -226,7 +311,7 @@
       </table>
 
       <div class="footer-note">
-        <strong>Client Ownership Guarantee:</strong> All Vercel, Railway, ImageKit, PayU, and domain accounts remain 100% under Phanoré Paris ownership, with full Git source code handover at Stage 1 completion.
+        <strong>Client Ownership Guarantee:</strong> All Vercel, Railway, ImageKit, PayU, and domain accounts remain 100% under Phanoré Paris ownership, with full Git source code handover at Stage 1 completion. Taxes (GST), if applicable, are billed extra against a valid invoice.
       </div>
     </div>
   </div>
