@@ -39,7 +39,7 @@ export default function CartDrawer() {
             : isBotanica
             ? "bg-[#FBF9F4] border-l border-[#E2DDD2] text-[#19241E]"
             : isFuturistic
-            ? "bg-[#0D111C] border-l border-[#00E5FF]/35 text-[#F4F7FB]"
+            ? "bg-[#F8F7FC] border-l border-[#141522]/15 text-[#141522]"
             : "bg-[#FDFBF7] border-l border-[#EAE0D5] text-[#2D0A10]"
         }`}
       >

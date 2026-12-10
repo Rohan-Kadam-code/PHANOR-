@@ -845,9 +845,9 @@ FUTURISTIC1_DEMO = DemoConfig(
             "finish": "Liquid Iridescent Silk",
             "volume": "2-Piece Trench + Corset",
             "variants": [
-                {"name": "Obsidian Chrome", "shade_hex": "#1E2433", "sku": "FUT-OUT-01A", "stock": 10},
+                {"name": "Neon Rose Silk", "shade_hex": "#FF2E7E", "sku": "FUT-OUT-01A", "stock": 10},
                 {"name": "Champagne Hologram", "shade_hex": "#D8B878", "sku": "FUT-OUT-01B", "stock": 8},
-                {"name": "Bordeaux Laser", "shade_hex": "#7A1628", "sku": "FUT-OUT-01C", "stock": 6},
+                {"name": "Cobalt Chrome", "shade_hex": "#1D4ED8", "sku": "FUT-OUT-01C", "stock": 6},
             ],
         },
         {

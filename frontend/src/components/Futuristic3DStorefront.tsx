@@ -43,7 +43,7 @@ const STATION_LAYOUT: {
     kind: "trench",
     pos: [-6.4, 0, -3.4],
     lookAngle: 0.72,
-    defaultHex: "#1E2433",
+    defaultHex: "#FF2E7E",
   },
   {
     slug: "holo-weave-draped-gown",
@@ -51,7 +51,7 @@ const STATION_LAYOUT: {
     kind: "gown",
     pos: [0, 0, -6.2],
     lookAngle: 0,
-    defaultHex: "#D95D82",
+    defaultHex: "#00B4D8",
   },
   {
     slug: "neo-tailored-jacket-set",
@@ -59,7 +59,7 @@ const STATION_LAYOUT: {
     kind: "suit",
     pos: [6.4, 0, -3.4],
     lookAngle: -0.72,
-    defaultHex: "#1D4ED8",
+    defaultHex: "#4F46E5",
   },
   {
     slug: "prism-core-complexion-pod",
@@ -67,7 +67,7 @@ const STATION_LAYOUT: {
     kind: "complexion",
     pos: [-4.6, 0, 3.6],
     lookAngle: 2.25,
-    defaultHex: "#F3DFD2",
+    defaultHex: "#F5B895",
   },
   {
     slug: "chrome-glaze-lip-capsule",
@@ -75,7 +75,7 @@ const STATION_LAYOUT: {
     kind: "lip",
     pos: [4.6, 0, 3.6],
     lookAngle: -2.25,
-    defaultHex: "#B31B4B",
+    defaultHex: "#E11D48",
   },
 ];
 
@@ -165,8 +165,8 @@ export default function Futuristic3DStorefront() {
     if (!container) return;
 
     const scene = new THREE.Scene();
-    scene.background = new THREE.Color(0x07090f);
-    scene.fog = new THREE.FogExp2(0x07090f, 0.032);
+    scene.background = new THREE.Color(0xefeafd);
+    scene.fog = new THREE.FogExp2(0xefeafd, 0.015);
 
     const width = container.clientWidth || 1200;
     const height = container.clientHeight || 720;
@@ -178,17 +178,17 @@ export default function Futuristic3DStorefront() {
     renderer.setSize(width, height);
     renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
     renderer.toneMapping = THREE.ACESFilmicToneMapping;
-    renderer.toneMappingExposure = 1.15;
+    renderer.toneMappingExposure = 1.08;
     renderer.shadowMap.enabled = true;
     renderer.shadowMap.type = THREE.PCFSoftShadowMap;
     container.appendChild(renderer.domElement);
 
-    // Studio & Futuristic Gallery Lighting
-    const hemi = new THREE.HemisphereLight(0xdce8ff, 0x1a1422, 0.95);
+    // Bright Luminous Pop Studio Lighting
+    const hemi = new THREE.HemisphereLight(0xffffff, 0xe2dcf5, 1.45);
     scene.add(hemi);
 
-    const keyLight = new THREE.DirectionalLight(0xfff1dc, 2.2);
-    keyLight.position.set(6, 12, 7);
+    const keyLight = new THREE.DirectionalLight(0xfff9f2, 2.5);
+    keyLight.position.set(6, 12, 8);
     keyLight.castShadow = true;
     keyLight.shadow.mapSize.set(1024, 1024);
     keyLight.shadow.camera.near = 1;
@@ -200,13 +200,13 @@ export default function Futuristic3DStorefront() {
     keyLight.shadow.camera.bottom = -d;
     scene.add(keyLight);
 
-    const rimCyan = new THREE.PointLight(0x00e5ff, 8, 22);
+    const rimCyan = new THREE.PointLight(0x00b4d8, 10, 26);
     rimCyan.position.set(-7, 4.5, -5);
     scene.add(rimCyan);
 
-    const rimGold = new THREE.PointLight(0xe6c17a, 8, 22);
-    rimGold.position.set(7, 4.5, -4);
-    scene.add(rimGold);
+    const rimPink = new THREE.PointLight(0xff2e7e, 10, 26);
+    rimPink.position.set(7, 4.5, -4);
+    scene.add(rimPink);
 
     const env = buildShowroomEnvironment(scene);
 
@@ -517,24 +517,24 @@ export default function Futuristic3DStorefront() {
   };
 
   return (
-    <div className="bg-[#07090F] text-[#F4F7FB]">
+    <div className="bg-gradient-to-b from-[#EFEAFD] via-[#F9F7FD] to-[#FFFDF8] text-[#141522]">
       {/* 1. Interactive 3D Flagship Showroom Viewport */}
-      <section className="relative w-full h-[calc(100vh-110px)] min-h-[620px] max-h-[860px] overflow-hidden border-b border-white/10">
+      <section className="relative w-full h-[calc(100vh-110px)] min-h-[620px] max-h-[860px] overflow-hidden border-b border-[#141522]/10">
         <div ref={containerRef} className="w-full h-full" />
 
         {/* Top-Left HUD Status & Controls */}
         <div className="pointer-events-none absolute top-4 left-4 right-4 flex items-start justify-between gap-4 z-10">
-          <div className="pointer-events-auto bg-[#0D111C]/80 backdrop-blur-md border border-white/15 rounded-2xl px-4 py-3 space-y-1.5 max-w-md shadow-2xl">
+          <div className="pointer-events-auto bg-white/88 backdrop-blur-md border border-[#141522]/15 rounded-2xl px-4 py-3 space-y-1.5 max-w-md shadow-xl">
             <div className="flex items-center gap-2">
-              <span className="w-2 h-2 rounded-full bg-[#00E5FF] animate-pulse" />
-              <span className="text-[10px] font-mono uppercase tracking-[0.25em] text-[#00E5FF]">
+              <span className="w-2 h-2 rounded-full bg-[#FF2E7E] animate-pulse" />
+              <span className="text-[10px] font-mono font-bold uppercase tracking-[0.25em] text-[#FF2E7E]">
                 {selectedSlug ? "360° OUTFIT INSPECTION" : "FREE-ROAM SHOWROOM"}
               </span>
             </div>
-            <h1 className="text-lg sm:text-xl font-semibold tracking-tight">
+            <h1 className="text-lg sm:text-xl font-bold tracking-tight text-[#141522]">
               {activeProduct ? activeProduct.name : "Phanoré Neo-Atelier 2030"}
             </h1>
-            <p className="text-[11px] text-white/70">
+            <p className="text-[11px] text-[#4A4E69]">
               {selectedSlug
                 ? "Drag to spin 360° · Scroll to zoom · Switch colorways live on the right"
                 : "WASD / Arrows or click floor to walk · Drag to look · Click any 3D outfit to inspect"}
@@ -543,7 +543,7 @@ export default function Futuristic3DStorefront() {
               <button
                 type="button"
                 onClick={enterWalkMode}
-                className="mt-1 inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-[#00E5FF] text-[#07090F] text-[11px] font-bold uppercase tracking-wider cursor-pointer hover:bg-white transition-colors"
+                className="mt-1 inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-[#FF2E7E] text-white text-[11px] font-bold uppercase tracking-wider cursor-pointer hover:bg-[#1D4ED8] transition-colors"
               >
                 <Footprints className="w-3.5 h-3.5" /> Return To Walk Mode (ESC)
               </button>
@@ -551,13 +551,13 @@ export default function Futuristic3DStorefront() {
           </div>
 
           {/* Top-Right Showroom Floor Radar */}
-          <div className="pointer-events-auto hidden md:flex flex-col items-center bg-[#0D111C]/80 backdrop-blur-md border border-white/15 rounded-2xl p-3 shadow-2xl">
-            <div className="flex items-center gap-1.5 text-[10px] font-mono uppercase tracking-widest text-[#E6C17A] mb-1.5">
+          <div className="pointer-events-auto hidden md:flex flex-col items-center bg-white/88 backdrop-blur-md border border-[#141522]/15 rounded-2xl p-3 shadow-xl">
+            <div className="flex items-center gap-1.5 text-[10px] font-mono font-bold uppercase tracking-widest text-[#1D4ED8] mb-1.5">
               <Compass className="w-3.5 h-3.5" /> Floor Map
             </div>
-            <svg width="116" height="116" viewBox="-16 -16 32 32" className="rounded-full bg-[#07090F] border border-white/15">
-              <circle cx="0" cy="0" r="14" fill="none" stroke="rgba(230,193,122,0.25)" strokeWidth="0.3" />
-              <circle cx="0" cy="0" r="7.5" fill="none" stroke="rgba(0,229,255,0.25)" strokeWidth="0.3" />
+            <svg width="116" height="116" viewBox="-16 -16 32 32" className="rounded-full bg-[#F5F2FC] border border-[#141522]/15">
+              <circle cx="0" cy="0" r="14" fill="none" stroke="rgba(255,46,126,0.28)" strokeWidth="0.35" />
+              <circle cx="0" cy="0" r="7.5" fill="none" stroke="rgba(0,180,216,0.35)" strokeWidth="0.35" />
               {STATION_LAYOUT.map((s) => {
                 const isActive = selectedSlug === s.slug;
                 return (
@@ -569,21 +569,21 @@ export default function Futuristic3DStorefront() {
                     <circle
                       cx={s.pos[0]}
                       cy={s.pos[2]}
-                      r={isActive ? 1.5 : 1.05}
-                      fill={isActive ? "#00E5FF" : "#E6C17A"}
+                      r={isActive ? 1.6 : 1.1}
+                      fill={isActive ? "#FF2E7E" : "#1D4ED8"}
                     />
                   </g>
                 );
               })}
               {/* Player marker */}
-              <circle cx={avatarRadar.x} cy={avatarRadar.z} r="1.0" fill="#FFFFFF" />
+              <circle cx={avatarRadar.x} cy={avatarRadar.z} r="1.15" fill="#141522" stroke="#FFFFFF" strokeWidth="0.4" />
             </svg>
           </div>
         </div>
 
         {/* Hover Tooltip */}
         {hoveredSlug && !selectedSlug && (
-          <div className="pointer-events-none absolute top-24 left-1/2 -translate-x-1/2 px-4 py-2 rounded-full bg-[#00E5FF] text-[#07090F] text-xs font-bold uppercase tracking-wider shadow-lg z-10">
+          <div className="pointer-events-none absolute top-24 left-1/2 -translate-x-1/2 px-4 py-2 rounded-full bg-[#FF2E7E] text-white text-xs font-bold uppercase tracking-wider shadow-lg z-10">
             Click to Inspect{" "}
             {STATION_LAYOUT.find((s) => s.slug === hoveredSlug)?.shortLabel || "Item"}
           </div>
@@ -591,14 +591,14 @@ export default function Futuristic3DStorefront() {
 
         {/* Bottom-Left Touch / Mouse Walk Pad */}
         {!selectedSlug && (
-          <div className="absolute bottom-20 left-4 z-10 bg-[#0D111C]/75 backdrop-blur-md border border-white/15 rounded-2xl p-2 grid grid-cols-3 gap-1 w-28">
+          <div className="absolute bottom-20 left-4 z-10 bg-white/88 backdrop-blur-md border border-[#141522]/15 rounded-2xl p-2 grid grid-cols-3 gap-1 w-28 shadow-lg">
             <div />
             <button
               type="button"
               onPointerDown={() => holdKey("KeyW", true)}
               onPointerUp={() => holdKey("KeyW", false)}
               onPointerLeave={() => holdKey("KeyW", false)}
-              className="p-2 rounded-lg bg-white/10 hover:bg-[#00E5FF] hover:text-[#07090F] flex justify-center cursor-pointer"
+              className="p-2 rounded-lg bg-[#EFEAFD] hover:bg-[#FF2E7E] hover:text-white flex justify-center cursor-pointer"
               aria-label="Walk forward"
             >
               <ArrowUp className="w-4 h-4" />
@@ -609,7 +609,7 @@ export default function Futuristic3DStorefront() {
               onPointerDown={() => holdKey("KeyA", true)}
               onPointerUp={() => holdKey("KeyA", false)}
               onPointerLeave={() => holdKey("KeyA", false)}
-              className="p-2 rounded-lg bg-white/10 hover:bg-[#00E5FF] hover:text-[#07090F] flex justify-center cursor-pointer"
+              className="p-2 rounded-lg bg-[#EFEAFD] hover:bg-[#FF2E7E] hover:text-white flex justify-center cursor-pointer"
               aria-label="Walk left"
             >
               <ArrowLeft className="w-4 h-4" />
@@ -619,7 +619,7 @@ export default function Futuristic3DStorefront() {
               onPointerDown={() => holdKey("KeyS", true)}
               onPointerUp={() => holdKey("KeyS", false)}
               onPointerLeave={() => holdKey("KeyS", false)}
-              className="p-2 rounded-lg bg-white/10 hover:bg-[#00E5FF] hover:text-[#07090F] flex justify-center cursor-pointer"
+              className="p-2 rounded-lg bg-[#EFEAFD] hover:bg-[#FF2E7E] hover:text-white flex justify-center cursor-pointer"
               aria-label="Walk backward"
             >
               <ArrowDown className="w-4 h-4" />
@@ -629,7 +629,7 @@ export default function Futuristic3DStorefront() {
               onPointerDown={() => holdKey("KeyD", true)}
               onPointerUp={() => holdKey("KeyD", false)}
               onPointerLeave={() => holdKey("KeyD", false)}
-              className="p-2 rounded-lg bg-white/10 hover:bg-[#00E5FF] hover:text-[#07090F] flex justify-center cursor-pointer"
+              className="p-2 rounded-lg bg-[#EFEAFD] hover:bg-[#FF2E7E] hover:text-white flex justify-center cursor-pointer"
               aria-label="Walk right"
             >
               <ArrowRight className="w-4 h-4" />
@@ -639,54 +639,54 @@ export default function Futuristic3DStorefront() {
 
         {/* Right Floating Outfit / Product Inspector Panel */}
         {activeProduct && (
-          <aside className="absolute top-20 right-4 bottom-20 w-[calc(100%-2rem)] sm:w-96 bg-[#0D111C]/90 backdrop-blur-xl border border-[#00E5FF]/35 rounded-3xl p-6 flex flex-col justify-between gap-4 overflow-y-auto shadow-2xl z-20">
+          <aside className="absolute top-20 right-4 bottom-20 w-[calc(100%-2rem)] sm:w-96 bg-white/92 backdrop-blur-xl border border-[#141522]/15 rounded-3xl p-6 flex flex-col justify-between gap-4 overflow-y-auto shadow-2xl z-20">
             <div className="space-y-4">
               <div className="flex items-start justify-between gap-2">
                 <div>
-                  <span className="inline-flex items-center gap-1 text-[10px] font-mono uppercase tracking-[0.22em] text-[#00E5FF]">
+                  <span className="inline-flex items-center gap-1 text-[10px] font-mono font-bold uppercase tracking-[0.22em] text-[#FF2E7E]">
                     <Sparkles className="w-3 h-3" /> {activeProduct.badge || "3D SHOWCASE"}
                   </span>
-                  <h2 className="text-2xl font-semibold leading-tight mt-1">
+                  <h2 className="text-2xl font-bold leading-tight mt-1 text-[#141522]">
                     {activeProduct.name}
                   </h2>
-                  <p className="text-xs text-[#E6C17A] mt-0.5">{activeProduct.subtitle}</p>
+                  <p className="text-xs text-[#1D4ED8] font-medium mt-0.5">{activeProduct.subtitle}</p>
                 </div>
                 <button
                   type="button"
                   onClick={enterWalkMode}
-                  className="p-1.5 rounded-full bg-white/10 hover:bg-white/20 cursor-pointer"
+                  className="p-1.5 rounded-full bg-[#EFEAFD] hover:bg-[#FF2E7E] hover:text-white cursor-pointer"
                 >
                   <X className="w-4 h-4" />
                 </button>
               </div>
 
-              <div className="flex items-baseline justify-between py-3 border-y border-white/10">
-                <span className="text-3xl font-bold text-[#E6C17A]">
+              <div className="flex items-baseline justify-between py-3 border-y border-[#141522]/10">
+                <span className="text-3xl font-bold text-[#141522]">
                   {formatINR(activeProduct.price)}
                 </span>
                 <button
                   type="button"
                   onClick={() => setAutoSpin((s) => !s)}
-                  className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-[11px] font-semibold border cursor-pointer ${
+                  className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-[11px] font-bold border cursor-pointer ${
                     autoSpin
-                      ? "border-[#00E5FF] text-[#00E5FF] bg-[#00E5FF]/10"
-                      : "border-white/20 text-white/70"
+                      ? "border-[#FF2E7E] text-[#FF2E7E] bg-[#FF2E7E]/10"
+                      : "border-[#141522]/20 text-[#4A4E69]"
                   }`}
                 >
                   <RotateCw className="w-3.5 h-3.5" /> {autoSpin ? "360° Spin On" : "Paused"}
                 </button>
               </div>
 
-              <p className="text-xs text-white/75 leading-relaxed">{activeProduct.description}</p>
+              <p className="text-xs text-[#4A4E69] leading-relaxed">{activeProduct.description}</p>
 
               {/* Live 3D Colorway / Shade Selector */}
               {activeProduct.variants && activeProduct.variants.length > 0 && (
                 <div className="space-y-2">
                   <div className="flex items-center justify-between text-[11px]">
-                    <span className="font-mono uppercase tracking-wider text-white/70">
+                    <span className="font-mono font-bold uppercase tracking-wider text-[#4A4E69]">
                       Live 3D Colorway
                     </span>
-                    <span className="text-[#00E5FF] font-semibold">{activeVariant?.name}</span>
+                    <span className="text-[#FF2E7E] font-bold">{activeVariant?.name}</span>
                   </div>
                   <div className="grid grid-cols-1 gap-2">
                     {activeProduct.variants.map((v, idx) => {
@@ -700,14 +700,14 @@ export default function Futuristic3DStorefront() {
                           }
                           className={`flex items-center justify-between px-3 py-2 rounded-xl border text-left text-xs transition-all cursor-pointer ${
                             active
-                              ? "border-[#00E5FF] bg-[#00E5FF]/15 text-white"
-                              : "border-white/15 bg-white/5 text-white/75 hover:border-white/35"
+                              ? "border-[#FF2E7E] bg-[#FF2E7E]/10 text-[#141522] font-bold"
+                              : "border-[#141522]/15 bg-[#F8F7FC] text-[#4A4E69] hover:border-[#1D4ED8]"
                           }`}
                         >
                           <span className="flex items-center gap-2.5">
                             <span
-                              className="w-4 h-4 rounded-full border border-white/40"
-                              style={{ backgroundColor: v.shade_hex || "#00E5FF" }}
+                              className="w-4 h-4 rounded-full border border-black/25"
+                              style={{ backgroundColor: v.shade_hex || "#FF2E7E" }}
                             />
                             {v.name}
                           </span>
@@ -721,14 +721,14 @@ export default function Futuristic3DStorefront() {
                 </div>
               )}
 
-              <div className="grid grid-cols-2 gap-2 text-[11px] bg-white/5 rounded-xl p-3 border border-white/10">
+              <div className="grid grid-cols-2 gap-2 text-[11px] bg-[#F8F7FC] rounded-xl p-3 border border-[#141522]/10">
                 <div>
-                  <span className="text-white/50 block">Finish / Fabric</span>
-                  <span className="font-semibold">{activeProduct.finish}</span>
+                  <span className="text-[#6B708A] block">Finish / Fabric</span>
+                  <span className="font-semibold text-[#141522]">{activeProduct.finish}</span>
                 </div>
                 <div>
-                  <span className="text-white/50 block">Sizing / Volume</span>
-                  <span className="font-semibold">{activeProduct.skin_type}</span>
+                  <span className="text-[#6B708A] block">Sizing / Volume</span>
+                  <span className="font-semibold text-[#141522]">{activeProduct.skin_type}</span>
                 </div>
               </div>
             </div>
@@ -737,13 +737,13 @@ export default function Futuristic3DStorefront() {
               <button
                 type="button"
                 onClick={() => addItem(activeProduct, activeVariant, 1)}
-                className="w-full py-3.5 rounded-full bg-[#00E5FF] text-[#07090F] text-xs font-bold uppercase tracking-[0.2em] hover:bg-white transition-colors flex items-center justify-center gap-2 cursor-pointer"
+                className="w-full py-3.5 rounded-full bg-[#FF2E7E] text-white text-xs font-bold uppercase tracking-[0.2em] hover:bg-[#1D4ED8] transition-colors flex items-center justify-center gap-2 cursor-pointer shadow-lg shadow-[#FF2E7E]/25"
               >
                 <Plus className="w-4 h-4" /> Add To Bag — {formatINR(activeProduct.price)}
               </button>
               <Link
                 href={`/products/${activeProduct.slug}`}
-                className="w-full py-2.5 rounded-full border border-white/25 text-white text-xs font-semibold uppercase tracking-wider hover:border-[#E6C17A] flex items-center justify-center gap-1.5"
+                className="w-full py-2.5 rounded-full border border-[#141522]/20 text-[#141522] text-xs font-semibold uppercase tracking-wider hover:border-[#FF2E7E] flex items-center justify-center gap-1.5"
               >
                 <Eye className="w-3.5 h-3.5" /> Full Lookbook &amp; Specs
               </Link>
@@ -752,7 +752,7 @@ export default function Futuristic3DStorefront() {
         )}
 
         {/* Bottom Center Station Quick-Jump Dock */}
-        <div className="absolute bottom-16 sm:bottom-20 left-1/2 -translate-x-1/2 z-10 flex items-center gap-1.5 bg-[#0D111C]/85 backdrop-blur-md border border-white/15 rounded-full p-1.5 shadow-2xl max-w-[94vw] overflow-x-auto">
+        <div className="absolute bottom-16 sm:bottom-20 left-1/2 -translate-x-1/2 z-10 flex items-center gap-1.5 bg-white/90 backdrop-blur-md border border-[#141522]/15 rounded-full p-1.5 shadow-xl max-w-[94vw] overflow-x-auto">
           {STATION_LAYOUT.map((st) => {
             const active = selectedSlug === st.slug;
             return (
@@ -760,10 +760,10 @@ export default function Futuristic3DStorefront() {
                 key={st.slug}
                 type="button"
                 onClick={() => focusStation(st.slug)}
-                className={`whitespace-nowrap px-4 py-2 rounded-full text-[11px] font-semibold uppercase tracking-wider transition-all cursor-pointer ${
+                className={`whitespace-nowrap px-4 py-2 rounded-full text-[11px] font-bold uppercase tracking-wider transition-all cursor-pointer ${
                   active
-                    ? "bg-[#00E5FF] text-[#07090F] font-bold"
-                    : "text-white/80 hover:bg-white/10"
+                    ? "bg-[#FF2E7E] text-white shadow-sm"
+                    : "text-[#141522] hover:bg-[#EFEAFD]"
                 }`}
               >
                 {st.shortLabel}
@@ -777,16 +777,16 @@ export default function Futuristic3DStorefront() {
       <section className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8 py-16 space-y-8">
         <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
           <div>
-            <p className="text-[11px] font-mono uppercase tracking-[0.28em] text-[#00E5FF]">
+            <p className="text-[11px] font-mono font-bold uppercase tracking-[0.28em] text-[#FF2E7E]">
               NEO-ATELIER 2030 · CODE FUTURE20
             </p>
-            <h2 className="text-4xl font-semibold tracking-tight mt-1">
+            <h2 className="text-4xl font-bold tracking-tight mt-1 text-[#141522]">
               Showroom Outfits &amp; Beauty Tech
             </h2>
           </div>
           <Link
             href="/shop"
-            className="text-xs font-mono uppercase tracking-[0.2em] text-[#E6C17A] hover:underline"
+            className="text-xs font-mono font-bold uppercase tracking-[0.2em] text-[#1D4ED8] hover:underline"
           >
             Open Full Catalog →
           </Link>

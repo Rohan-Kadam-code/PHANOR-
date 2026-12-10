@@ -63,7 +63,7 @@ export default function Navbar() {
           : isBotanica
           ? "bg-[#FBF9F4]/95 border-[#E2DDD2]"
           : isFuturistic
-          ? "bg-[#07090F]/95 border-white/15 text-[#F4F7FB]"
+          ? "bg-[#F6F4FE]/95 border-[#141522]/15 text-[#141522]"
           : "bg-[#FDFBF7]/92 border-[#EAE0D5]"
       }`}
     >
@@ -77,7 +77,7 @@ export default function Navbar() {
             : isBotanica
             ? "bg-[#1E3A2F] text-[#FBF9F4]"
             : isFuturistic
-            ? "bg-[#00E5FF] text-[#07090F] font-bold"
+            ? "bg-gradient-to-r from-[#FF2E7E] via-[#4F46E5] to-[#00B4D8] text-white font-bold"
             : "bg-[#3B050E] text-[#FDFBF7]"
         }`}
       >
@@ -105,7 +105,7 @@ export default function Navbar() {
                   : isBotanica
                   ? "font-editorial text-[#1E3A2F]"
                   : isFuturistic
-                  ? "font-mono text-[#F4F7FB] tracking-[0.18em]"
+                  ? "font-mono text-[#141522] tracking-[0.18em]"
                   : "font-editorial text-[#3B050E]"
               }`}
             >
@@ -113,7 +113,7 @@ export default function Navbar() {
             </span>
             <span
               className={`text-[9px] tracking-[0.32em] uppercase mt-0.5 ${
-                isFuturistic ? "text-[#00E5FF]" : "text-[#6B5345]"
+                isFuturistic ? "text-[#FF2E7E] font-bold" : "text-[#6B5345]"
               }`}
             >
               {isPop
@@ -213,7 +213,7 @@ export default function Navbar() {
                 : isBotanica
                 ? "rounded-full bg-[#1E3A2F] text-[#FBF9F4]"
                 : isFuturistic
-                ? "rounded-full bg-[#00E5FF] text-[#07090F]"
+                ? "rounded-full bg-[#FF2E7E] text-white"
                 : "rounded-full bg-[#3B050E] text-[#FDFBF7] shadow-sm"
             }`}
           >

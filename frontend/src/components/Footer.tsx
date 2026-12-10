@@ -44,25 +44,25 @@ export default function Footer() {
     if (isBotanica) {
     if (isFuturistic) {
     return (
-      <footer className="bg-[#07090F] text-[#F4F7FB] border-t border-white/15">
+      <footer className="bg-[#181B34] text-[#F4F7FB] border-t-4 border-[#FF2E7E]">
         <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8 py-14">
           <div className="grid grid-cols-1 md:grid-cols-12 gap-10">
             <div className="md:col-span-5 space-y-3">
               <p className="font-mono text-2xl tracking-[0.2em] text-[#00E5FF]">
                 PHANORÉ NEO-ATELIER
               </p>
-              <p className="text-xs uppercase tracking-[0.25em] text-[#E6C17A]">
+              <p className="text-xs uppercase tracking-[0.25em] text-[#FF2E7E] font-bold">
                 Walk. Inspect. Wear The Future.
               </p>
-              <p className="text-sm text-white/70 max-w-sm">
-                Interactive 3D flagship showroom pairing sculpted couture outerwear with refillable photon beauty tech.
+              <p className="text-sm text-white/75 max-w-sm">
+                Interactive 3D flagship showroom pairing vibrant couture outerwear with refillable beauty tech.
               </p>
             </div>
             <div className="md:col-span-3 space-y-2.5 text-xs font-mono uppercase tracking-[0.18em]">
-              <p className="text-[#E6C17A] pb-1">Showroom</p>
-              <Link href="/demos/atelier-3d" className="block hover:text-[#00E5FF]">3D Flagship Floor</Link>
-              <Link href="/shop" className="block hover:text-[#00E5FF]">Full Catalog</Link>
-              <Link href="/account" className="block hover:text-[#00E5FF]">Client Pass</Link>
+              <p className="text-[#00E5FF] pb-1">Showroom</p>
+              <Link href="/demos/atelier-3d" className="block hover:text-[#FF2E7E]">3D Flagship Floor</Link>
+              <Link href="/shop" className="block hover:text-[#FF2E7E]">Full Catalog</Link>
+              <Link href="/account" className="block hover:text-[#FF2E7E]">Client Pass</Link>
             </div>
             <div className="md:col-span-4 space-y-3">
               <p className="text-xs font-mono uppercase tracking-[0.2em] text-[#00E5FF]">
@@ -75,12 +75,12 @@ export default function Footer() {
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
                   placeholder="ENTER EMAIL"
-                  className="flex-1 px-4 py-3 rounded-full bg-[#0D111C] border border-white/20 text-xs font-mono text-white focus:outline-none focus:border-[#00E5FF]"
+                  className="flex-1 px-4 py-3 rounded-full bg-white/10 border border-white/25 text-xs font-mono text-white focus:outline-none focus:border-[#FF2E7E]"
                 />
                 <button
                   type="submit"
                   disabled={submitting}
-                  className="px-6 py-3 rounded-full bg-[#00E5FF] text-[#07090F] text-xs font-bold uppercase tracking-wider cursor-pointer"
+                  className="px-6 py-3 rounded-full bg-[#FF2E7E] text-white text-xs font-bold uppercase tracking-wider cursor-pointer"
                 >
                   {submitting ? "..." : "Join"}
                 </button>
@@ -88,7 +88,7 @@ export default function Footer() {
               {statusMsg && <p className="text-xs text-[#00E5FF]">{statusMsg}</p>}
             </div>
           </div>
-          <div className="mt-10 pt-6 border-t border-white/10 flex justify-between text-[11px] font-mono text-white/55">
+          <div className="mt-10 pt-6 border-t border-white/15 flex justify-between text-[11px] font-mono text-white/60">
             <span>© {new Date().getFullYear()} PHANORÉ NEO-ATELIER 2030</span>
             <span>WEBGL 3D FLAGSHIP</span>
           </div>
@@ -154,25 +154,25 @@ export default function Footer() {
 
   if (isFuturistic) {
     return (
-      <footer className="bg-[#07090F] text-[#F4F7FB] border-t border-white/15">
+      <footer className="bg-[#181B34] text-[#F4F7FB] border-t-4 border-[#FF2E7E]">
         <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8 py-14">
           <div className="grid grid-cols-1 md:grid-cols-12 gap-10">
             <div className="md:col-span-5 space-y-3">
               <p className="font-mono text-2xl tracking-[0.2em] text-[#00E5FF]">
                 PHANORÉ NEO-ATELIER
               </p>
-              <p className="text-xs uppercase tracking-[0.25em] text-[#E6C17A]">
+              <p className="text-xs uppercase tracking-[0.25em] text-[#FF2E7E] font-bold">
                 Walk. Inspect. Wear The Future.
               </p>
-              <p className="text-sm text-white/70 max-w-sm">
-                Interactive 3D flagship showroom pairing sculpted couture outerwear with refillable photon beauty tech.
+              <p className="text-sm text-white/75 max-w-sm">
+                Interactive 3D flagship showroom pairing vibrant couture outerwear with refillable beauty tech.
               </p>
             </div>
             <div className="md:col-span-3 space-y-2.5 text-xs font-mono uppercase tracking-[0.18em]">
-              <p className="text-[#E6C17A] pb-1">Showroom</p>
-              <Link href="/demos/atelier-3d" className="block hover:text-[#00E5FF]">3D Flagship Floor</Link>
-              <Link href="/shop" className="block hover:text-[#00E5FF]">Full Catalog</Link>
-              <Link href="/account" className="block hover:text-[#00E5FF]">Client Pass</Link>
+              <p className="text-[#00E5FF] pb-1">Showroom</p>
+              <Link href="/demos/atelier-3d" className="block hover:text-[#FF2E7E]">3D Flagship Floor</Link>
+              <Link href="/shop" className="block hover:text-[#FF2E7E]">Full Catalog</Link>
+              <Link href="/account" className="block hover:text-[#FF2E7E]">Client Pass</Link>
             </div>
             <div className="md:col-span-4 space-y-3">
               <p className="text-xs font-mono uppercase tracking-[0.2em] text-[#00E5FF]">
@@ -185,12 +185,12 @@ export default function Footer() {
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
                   placeholder="ENTER EMAIL"
-                  className="flex-1 px-4 py-3 rounded-full bg-[#0D111C] border border-white/20 text-xs font-mono text-white focus:outline-none focus:border-[#00E5FF]"
+                  className="flex-1 px-4 py-3 rounded-full bg-white/10 border border-white/25 text-xs font-mono text-white focus:outline-none focus:border-[#FF2E7E]"
                 />
                 <button
                   type="submit"
                   disabled={submitting}
-                  className="px-6 py-3 rounded-full bg-[#00E5FF] text-[#07090F] text-xs font-bold uppercase tracking-wider cursor-pointer"
+                  className="px-6 py-3 rounded-full bg-[#FF2E7E] text-white text-xs font-bold uppercase tracking-wider cursor-pointer"
                 >
                   {submitting ? "..." : "Join"}
                 </button>
@@ -198,7 +198,7 @@ export default function Footer() {
               {statusMsg && <p className="text-xs text-[#00E5FF]">{statusMsg}</p>}
             </div>
           </div>
-          <div className="mt-10 pt-6 border-t border-white/10 flex justify-between text-[11px] font-mono text-white/55">
+          <div className="mt-10 pt-6 border-t border-white/15 flex justify-between text-[11px] font-mono text-white/60">
             <span>© {new Date().getFullYear()} PHANORÉ NEO-ATELIER 2030</span>
             <span>WEBGL 3D FLAGSHIP</span>
           </div>
@@ -278,25 +278,25 @@ export default function Footer() {
     if (isBotanica) {
     if (isFuturistic) {
     return (
-      <footer className="bg-[#07090F] text-[#F4F7FB] border-t border-white/15">
+      <footer className="bg-[#181B34] text-[#F4F7FB] border-t-4 border-[#FF2E7E]">
         <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8 py-14">
           <div className="grid grid-cols-1 md:grid-cols-12 gap-10">
             <div className="md:col-span-5 space-y-3">
               <p className="font-mono text-2xl tracking-[0.2em] text-[#00E5FF]">
                 PHANORÉ NEO-ATELIER
               </p>
-              <p className="text-xs uppercase tracking-[0.25em] text-[#E6C17A]">
+              <p className="text-xs uppercase tracking-[0.25em] text-[#FF2E7E] font-bold">
                 Walk. Inspect. Wear The Future.
               </p>
-              <p className="text-sm text-white/70 max-w-sm">
-                Interactive 3D flagship showroom pairing sculpted couture outerwear with refillable photon beauty tech.
+              <p className="text-sm text-white/75 max-w-sm">
+                Interactive 3D flagship showroom pairing vibrant couture outerwear with refillable beauty tech.
               </p>
             </div>
             <div className="md:col-span-3 space-y-2.5 text-xs font-mono uppercase tracking-[0.18em]">
-              <p className="text-[#E6C17A] pb-1">Showroom</p>
-              <Link href="/demos/atelier-3d" className="block hover:text-[#00E5FF]">3D Flagship Floor</Link>
-              <Link href="/shop" className="block hover:text-[#00E5FF]">Full Catalog</Link>
-              <Link href="/account" className="block hover:text-[#00E5FF]">Client Pass</Link>
+              <p className="text-[#00E5FF] pb-1">Showroom</p>
+              <Link href="/demos/atelier-3d" className="block hover:text-[#FF2E7E]">3D Flagship Floor</Link>
+              <Link href="/shop" className="block hover:text-[#FF2E7E]">Full Catalog</Link>
+              <Link href="/account" className="block hover:text-[#FF2E7E]">Client Pass</Link>
             </div>
             <div className="md:col-span-4 space-y-3">
               <p className="text-xs font-mono uppercase tracking-[0.2em] text-[#00E5FF]">
@@ -309,12 +309,12 @@ export default function Footer() {
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
                   placeholder="ENTER EMAIL"
-                  className="flex-1 px-4 py-3 rounded-full bg-[#0D111C] border border-white/20 text-xs font-mono text-white focus:outline-none focus:border-[#00E5FF]"
+                  className="flex-1 px-4 py-3 rounded-full bg-white/10 border border-white/25 text-xs font-mono text-white focus:outline-none focus:border-[#FF2E7E]"
                 />
                 <button
                   type="submit"
                   disabled={submitting}
-                  className="px-6 py-3 rounded-full bg-[#00E5FF] text-[#07090F] text-xs font-bold uppercase tracking-wider cursor-pointer"
+                  className="px-6 py-3 rounded-full bg-[#FF2E7E] text-white text-xs font-bold uppercase tracking-wider cursor-pointer"
                 >
                   {submitting ? "..." : "Join"}
                 </button>
@@ -322,7 +322,7 @@ export default function Footer() {
               {statusMsg && <p className="text-xs text-[#00E5FF]">{statusMsg}</p>}
             </div>
           </div>
-          <div className="mt-10 pt-6 border-t border-white/10 flex justify-between text-[11px] font-mono text-white/55">
+          <div className="mt-10 pt-6 border-t border-white/15 flex justify-between text-[11px] font-mono text-white/60">
             <span>© {new Date().getFullYear()} PHANORÉ NEO-ATELIER 2030</span>
             <span>WEBGL 3D FLAGSHIP</span>
           </div>
@@ -388,25 +388,25 @@ export default function Footer() {
 
   if (isFuturistic) {
     return (
-      <footer className="bg-[#07090F] text-[#F4F7FB] border-t border-white/15">
+      <footer className="bg-[#181B34] text-[#F4F7FB] border-t-4 border-[#FF2E7E]">
         <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8 py-14">
           <div className="grid grid-cols-1 md:grid-cols-12 gap-10">
             <div className="md:col-span-5 space-y-3">
               <p className="font-mono text-2xl tracking-[0.2em] text-[#00E5FF]">
                 PHANORÉ NEO-ATELIER
               </p>
-              <p className="text-xs uppercase tracking-[0.25em] text-[#E6C17A]">
+              <p className="text-xs uppercase tracking-[0.25em] text-[#FF2E7E] font-bold">
                 Walk. Inspect. Wear The Future.
               </p>
-              <p className="text-sm text-white/70 max-w-sm">
-                Interactive 3D flagship showroom pairing sculpted couture outerwear with refillable photon beauty tech.
+              <p className="text-sm text-white/75 max-w-sm">
+                Interactive 3D flagship showroom pairing vibrant couture outerwear with refillable beauty tech.
               </p>
             </div>
             <div className="md:col-span-3 space-y-2.5 text-xs font-mono uppercase tracking-[0.18em]">
-              <p className="text-[#E6C17A] pb-1">Showroom</p>
-              <Link href="/demos/atelier-3d" className="block hover:text-[#00E5FF]">3D Flagship Floor</Link>
-              <Link href="/shop" className="block hover:text-[#00E5FF]">Full Catalog</Link>
-              <Link href="/account" className="block hover:text-[#00E5FF]">Client Pass</Link>
+              <p className="text-[#00E5FF] pb-1">Showroom</p>
+              <Link href="/demos/atelier-3d" className="block hover:text-[#FF2E7E]">3D Flagship Floor</Link>
+              <Link href="/shop" className="block hover:text-[#FF2E7E]">Full Catalog</Link>
+              <Link href="/account" className="block hover:text-[#FF2E7E]">Client Pass</Link>
             </div>
             <div className="md:col-span-4 space-y-3">
               <p className="text-xs font-mono uppercase tracking-[0.2em] text-[#00E5FF]">
@@ -419,12 +419,12 @@ export default function Footer() {
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
                   placeholder="ENTER EMAIL"
-                  className="flex-1 px-4 py-3 rounded-full bg-[#0D111C] border border-white/20 text-xs font-mono text-white focus:outline-none focus:border-[#00E5FF]"
+                  className="flex-1 px-4 py-3 rounded-full bg-white/10 border border-white/25 text-xs font-mono text-white focus:outline-none focus:border-[#FF2E7E]"
                 />
                 <button
                   type="submit"
                   disabled={submitting}
-                  className="px-6 py-3 rounded-full bg-[#00E5FF] text-[#07090F] text-xs font-bold uppercase tracking-wider cursor-pointer"
+                  className="px-6 py-3 rounded-full bg-[#FF2E7E] text-white text-xs font-bold uppercase tracking-wider cursor-pointer"
                 >
                   {submitting ? "..." : "Join"}
                 </button>
@@ -432,7 +432,7 @@ export default function Footer() {
               {statusMsg && <p className="text-xs text-[#00E5FF]">{statusMsg}</p>}
             </div>
           </div>
-          <div className="mt-10 pt-6 border-t border-white/10 flex justify-between text-[11px] font-mono text-white/55">
+          <div className="mt-10 pt-6 border-t border-white/15 flex justify-between text-[11px] font-mono text-white/60">
             <span>© {new Date().getFullYear()} PHANORÉ NEO-ATELIER 2030</span>
             <span>WEBGL 3D FLAGSHIP</span>
           </div>
@@ -500,25 +500,25 @@ export default function Footer() {
   if (isBotanica) {
     if (isFuturistic) {
     return (
-      <footer className="bg-[#07090F] text-[#F4F7FB] border-t border-white/15">
+      <footer className="bg-[#181B34] text-[#F4F7FB] border-t-4 border-[#FF2E7E]">
         <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8 py-14">
           <div className="grid grid-cols-1 md:grid-cols-12 gap-10">
             <div className="md:col-span-5 space-y-3">
               <p className="font-mono text-2xl tracking-[0.2em] text-[#00E5FF]">
                 PHANORÉ NEO-ATELIER
               </p>
-              <p className="text-xs uppercase tracking-[0.25em] text-[#E6C17A]">
+              <p className="text-xs uppercase tracking-[0.25em] text-[#FF2E7E] font-bold">
                 Walk. Inspect. Wear The Future.
               </p>
-              <p className="text-sm text-white/70 max-w-sm">
-                Interactive 3D flagship showroom pairing sculpted couture outerwear with refillable photon beauty tech.
+              <p className="text-sm text-white/75 max-w-sm">
+                Interactive 3D flagship showroom pairing vibrant couture outerwear with refillable beauty tech.
               </p>
             </div>
             <div className="md:col-span-3 space-y-2.5 text-xs font-mono uppercase tracking-[0.18em]">
-              <p className="text-[#E6C17A] pb-1">Showroom</p>
-              <Link href="/demos/atelier-3d" className="block hover:text-[#00E5FF]">3D Flagship Floor</Link>
-              <Link href="/shop" className="block hover:text-[#00E5FF]">Full Catalog</Link>
-              <Link href="/account" className="block hover:text-[#00E5FF]">Client Pass</Link>
+              <p className="text-[#00E5FF] pb-1">Showroom</p>
+              <Link href="/demos/atelier-3d" className="block hover:text-[#FF2E7E]">3D Flagship Floor</Link>
+              <Link href="/shop" className="block hover:text-[#FF2E7E]">Full Catalog</Link>
+              <Link href="/account" className="block hover:text-[#FF2E7E]">Client Pass</Link>
             </div>
             <div className="md:col-span-4 space-y-3">
               <p className="text-xs font-mono uppercase tracking-[0.2em] text-[#00E5FF]">
@@ -531,12 +531,12 @@ export default function Footer() {
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
                   placeholder="ENTER EMAIL"
-                  className="flex-1 px-4 py-3 rounded-full bg-[#0D111C] border border-white/20 text-xs font-mono text-white focus:outline-none focus:border-[#00E5FF]"
+                  className="flex-1 px-4 py-3 rounded-full bg-white/10 border border-white/25 text-xs font-mono text-white focus:outline-none focus:border-[#FF2E7E]"
                 />
                 <button
                   type="submit"
                   disabled={submitting}
-                  className="px-6 py-3 rounded-full bg-[#00E5FF] text-[#07090F] text-xs font-bold uppercase tracking-wider cursor-pointer"
+                  className="px-6 py-3 rounded-full bg-[#FF2E7E] text-white text-xs font-bold uppercase tracking-wider cursor-pointer"
                 >
                   {submitting ? "..." : "Join"}
                 </button>
@@ -544,7 +544,7 @@ export default function Footer() {
               {statusMsg && <p className="text-xs text-[#00E5FF]">{statusMsg}</p>}
             </div>
           </div>
-          <div className="mt-10 pt-6 border-t border-white/10 flex justify-between text-[11px] font-mono text-white/55">
+          <div className="mt-10 pt-6 border-t border-white/15 flex justify-between text-[11px] font-mono text-white/60">
             <span>© {new Date().getFullYear()} PHANORÉ NEO-ATELIER 2030</span>
             <span>WEBGL 3D FLAGSHIP</span>
           </div>
@@ -610,25 +610,25 @@ export default function Footer() {
 
   if (isFuturistic) {
     return (
-      <footer className="bg-[#07090F] text-[#F4F7FB] border-t border-white/15">
+      <footer className="bg-[#181B34] text-[#F4F7FB] border-t-4 border-[#FF2E7E]">
         <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8 py-14">
           <div className="grid grid-cols-1 md:grid-cols-12 gap-10">
             <div className="md:col-span-5 space-y-3">
               <p className="font-mono text-2xl tracking-[0.2em] text-[#00E5FF]">
                 PHANORÉ NEO-ATELIER
               </p>
-              <p className="text-xs uppercase tracking-[0.25em] text-[#E6C17A]">
+              <p className="text-xs uppercase tracking-[0.25em] text-[#FF2E7E] font-bold">
                 Walk. Inspect. Wear The Future.
               </p>
-              <p className="text-sm text-white/70 max-w-sm">
-                Interactive 3D flagship showroom pairing sculpted couture outerwear with refillable photon beauty tech.
+              <p className="text-sm text-white/75 max-w-sm">
+                Interactive 3D flagship showroom pairing vibrant couture outerwear with refillable beauty tech.
               </p>
             </div>
             <div className="md:col-span-3 space-y-2.5 text-xs font-mono uppercase tracking-[0.18em]">
-              <p className="text-[#E6C17A] pb-1">Showroom</p>
-              <Link href="/demos/atelier-3d" className="block hover:text-[#00E5FF]">3D Flagship Floor</Link>
-              <Link href="/shop" className="block hover:text-[#00E5FF]">Full Catalog</Link>
-              <Link href="/account" className="block hover:text-[#00E5FF]">Client Pass</Link>
+              <p className="text-[#00E5FF] pb-1">Showroom</p>
+              <Link href="/demos/atelier-3d" className="block hover:text-[#FF2E7E]">3D Flagship Floor</Link>
+              <Link href="/shop" className="block hover:text-[#FF2E7E]">Full Catalog</Link>
+              <Link href="/account" className="block hover:text-[#FF2E7E]">Client Pass</Link>
             </div>
             <div className="md:col-span-4 space-y-3">
               <p className="text-xs font-mono uppercase tracking-[0.2em] text-[#00E5FF]">
@@ -641,12 +641,12 @@ export default function Footer() {
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
                   placeholder="ENTER EMAIL"
-                  className="flex-1 px-4 py-3 rounded-full bg-[#0D111C] border border-white/20 text-xs font-mono text-white focus:outline-none focus:border-[#00E5FF]"
+                  className="flex-1 px-4 py-3 rounded-full bg-white/10 border border-white/25 text-xs font-mono text-white focus:outline-none focus:border-[#FF2E7E]"
                 />
                 <button
                   type="submit"
                   disabled={submitting}
-                  className="px-6 py-3 rounded-full bg-[#00E5FF] text-[#07090F] text-xs font-bold uppercase tracking-wider cursor-pointer"
+                  className="px-6 py-3 rounded-full bg-[#FF2E7E] text-white text-xs font-bold uppercase tracking-wider cursor-pointer"
                 >
                   {submitting ? "..." : "Join"}
                 </button>
@@ -654,7 +654,7 @@ export default function Footer() {
               {statusMsg && <p className="text-xs text-[#00E5FF]">{statusMsg}</p>}
             </div>
           </div>
-          <div className="mt-10 pt-6 border-t border-white/10 flex justify-between text-[11px] font-mono text-white/55">
+          <div className="mt-10 pt-6 border-t border-white/15 flex justify-between text-[11px] font-mono text-white/60">
             <span>© {new Date().getFullYear()} PHANORÉ NEO-ATELIER 2030</span>
             <span>WEBGL 3D FLAGSHIP</span>
           </div>

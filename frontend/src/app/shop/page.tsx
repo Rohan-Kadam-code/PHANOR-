@@ -76,7 +76,7 @@ function ShopContent() {
           : isBotanica
           ? "bg-[#FBF9F4] text-[#19241E]"
           : isFuturistic
-          ? "bg-[#07090F] text-[#F4F7FB]"
+          ? "bg-gradient-to-b from-[#EFEAFD] to-[#FFFDF8] text-[#141522]"
           : ""
       }`}
     >

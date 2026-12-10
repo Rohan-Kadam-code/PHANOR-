@@ -41,8 +41,8 @@ export default function ProductCard({ product }: { product: Product }) {
     if (isBotanica) {
     if (isFuturistic) {
     return (
-      <div className="bg-[#0D111C] rounded-3xl border border-white/15 overflow-hidden flex flex-col group hover:border-[#00E5FF]/60 transition-all text-[#F4F7FB]">
-        <div className="relative aspect-[4/5] bg-[#07090F] overflow-hidden">
+      <div className="bg-white rounded-3xl border border-[#141522]/15 overflow-hidden flex flex-col group hover:border-[#FF2E7E] hover:shadow-xl transition-all text-[#141522]">
+        <div className="relative aspect-[4/5] bg-[#F5F2FC] overflow-hidden">
           <Link href={`/products/${product.slug}`} className="block w-full h-full">
             <ShadeProductVisual
               src={activeImg}
@@ -52,30 +52,30 @@ export default function ProductCard({ product }: { product: Product }) {
             />
           </Link>
           {product.badge && (
-            <span className="absolute top-4 left-4 px-3 py-1 rounded-full bg-[#00E5FF] text-[#07090F] text-[10px] font-bold uppercase tracking-wider z-10">
+            <span className="absolute top-4 left-4 px-3 py-1 rounded-full bg-[#FF2E7E] text-white text-[10px] font-bold uppercase tracking-wider z-10">
               {product.badge}
             </span>
           )}
           <button
             type="button"
             onClick={() => addItem(product, activeVariant, 1)}
-            className="absolute bottom-4 right-4 flex items-center gap-1.5 px-4 py-2.5 rounded-full bg-[#00E5FF] text-[#07090F] text-xs font-bold uppercase tracking-wider hover:bg-white transition-colors cursor-pointer z-10"
+            className="absolute bottom-4 right-4 flex items-center gap-1.5 px-4 py-2.5 rounded-full bg-[#1D4ED8] text-white text-xs font-bold uppercase tracking-wider hover:bg-[#FF2E7E] transition-colors cursor-pointer z-10 shadow-md"
           >
             <Plus className="w-3.5 h-3.5" /> Add
           </button>
         </div>
 
         {gallery.length > 1 && (
-          <div className="px-5 py-2.5 bg-[#07090F]/80 border-b border-white/10 flex items-center gap-1.5">
+          <div className="px-5 py-2.5 bg-[#FAF8FF] border-b border-[#141522]/10 flex items-center gap-1.5">
             {gallery.map((img, i) => (
               <button
                 key={img + i}
                 type="button"
                 onClick={() => setActiveImageIdx(i)}
-                className={`px-2.5 py-1 rounded-full text-[10px] font-mono uppercase cursor-pointer ${
+                className={`px-2.5 py-1 rounded-full text-[10px] font-mono font-bold uppercase cursor-pointer ${
                   activeImageIdx === i
-                    ? "bg-[#00E5FF] text-[#07090F] font-bold"
-                    : "bg-white/5 border border-white/15 text-white/75"
+                    ? "bg-[#FF2E7E] text-white"
+                    : "bg-white border border-[#141522]/15 text-[#4A4E69]"
                 }`}
               >
                 {isModelImage(img) ? "Model" : `0${i + 1}`}
@@ -86,21 +86,21 @@ export default function ProductCard({ product }: { product: Product }) {
 
         <div className="p-5 flex-1 flex flex-col justify-between gap-3">
           <div>
-            <div className="flex items-center justify-between text-[11px] font-mono text-[#00E5FF]">
+            <div className="flex items-center justify-between text-[11px] font-mono font-bold text-[#1D4ED8]">
               <span>{product.category?.name || "NEO-ATELIER"}</span>
-              <span className="inline-flex items-center gap-1 text-[#E6C17A]">
-                <Star className="w-3 h-3 fill-[#E6C17A]" /> {Number(product.rating).toFixed(1)}
+              <span className="inline-flex items-center gap-1 text-[#141522]">
+                <Star className="w-3 h-3 fill-[#FF2E7E] text-[#FF2E7E]" /> {Number(product.rating).toFixed(1)}
               </span>
             </div>
             <Link href={`/products/${product.slug}`}>
-              <h3 className="text-lg font-semibold mt-1 group-hover:text-[#00E5FF]">
+              <h3 className="text-lg font-bold mt-1 group-hover:text-[#FF2E7E]">
                 {product.name}
               </h3>
             </Link>
-            {product.subtitle && <p className="text-xs text-white/65 mt-0.5">{product.subtitle}</p>}
+            {product.subtitle && <p className="text-xs text-[#6B708A] mt-0.5">{product.subtitle}</p>}
           </div>
 
-          <div className="pt-3 border-t border-white/10 flex items-center justify-between">
+          <div className="pt-3 border-t border-[#141522]/10 flex items-center justify-between">
             <div className="flex gap-1.5">
               {product.variants?.slice(0, 5).map((v, idx) => (
                 <button
@@ -109,13 +109,13 @@ export default function ProductCard({ product }: { product: Product }) {
                   title={v.name}
                   onClick={() => handleSelectShade(idx)}
                   className={`w-4 h-4 rounded-full border cursor-pointer ${
-                    idx === selectedVariantIdx ? "ring-2 ring-[#00E5FF] scale-110" : "border-white/30"
+                    idx === selectedVariantIdx ? "ring-2 ring-[#FF2E7E] scale-110" : "border-black/20"
                   }`}
-                  style={{ backgroundColor: v.shade_hex || "#00E5FF" }}
+                  style={{ backgroundColor: v.shade_hex || "#FF2E7E" }}
                 />
               ))}
             </div>
-            <span className="text-base font-bold text-[#E6C17A]">{formatINR(effectivePrice)}</span>
+            <span className="text-base font-bold text-[#141522]">{formatINR(effectivePrice)}</span>
           </div>
         </div>
       </div>
@@ -207,8 +207,8 @@ export default function ProductCard({ product }: { product: Product }) {
 
   if (isFuturistic) {
     return (
-      <div className="bg-[#0D111C] rounded-3xl border border-white/15 overflow-hidden flex flex-col group hover:border-[#00E5FF]/60 transition-all text-[#F4F7FB]">
-        <div className="relative aspect-[4/5] bg-[#07090F] overflow-hidden">
+      <div className="bg-white rounded-3xl border border-[#141522]/15 overflow-hidden flex flex-col group hover:border-[#FF2E7E] hover:shadow-xl transition-all text-[#141522]">
+        <div className="relative aspect-[4/5] bg-[#F5F2FC] overflow-hidden">
           <Link href={`/products/${product.slug}`} className="block w-full h-full">
             <ShadeProductVisual
               src={activeImg}
@@ -218,30 +218,30 @@ export default function ProductCard({ product }: { product: Product }) {
             />
           </Link>
           {product.badge && (
-            <span className="absolute top-4 left-4 px-3 py-1 rounded-full bg-[#00E5FF] text-[#07090F] text-[10px] font-bold uppercase tracking-wider z-10">
+            <span className="absolute top-4 left-4 px-3 py-1 rounded-full bg-[#FF2E7E] text-white text-[10px] font-bold uppercase tracking-wider z-10">
               {product.badge}
             </span>
           )}
           <button
             type="button"
             onClick={() => addItem(product, activeVariant, 1)}
-            className="absolute bottom-4 right-4 flex items-center gap-1.5 px-4 py-2.5 rounded-full bg-[#00E5FF] text-[#07090F] text-xs font-bold uppercase tracking-wider hover:bg-white transition-colors cursor-pointer z-10"
+            className="absolute bottom-4 right-4 flex items-center gap-1.5 px-4 py-2.5 rounded-full bg-[#1D4ED8] text-white text-xs font-bold uppercase tracking-wider hover:bg-[#FF2E7E] transition-colors cursor-pointer z-10 shadow-md"
           >
             <Plus className="w-3.5 h-3.5" /> Add
           </button>
         </div>
 
         {gallery.length > 1 && (
-          <div className="px-5 py-2.5 bg-[#07090F]/80 border-b border-white/10 flex items-center gap-1.5">
+          <div className="px-5 py-2.5 bg-[#FAF8FF] border-b border-[#141522]/10 flex items-center gap-1.5">
             {gallery.map((img, i) => (
               <button
                 key={img + i}
                 type="button"
                 onClick={() => setActiveImageIdx(i)}
-                className={`px-2.5 py-1 rounded-full text-[10px] font-mono uppercase cursor-pointer ${
+                className={`px-2.5 py-1 rounded-full text-[10px] font-mono font-bold uppercase cursor-pointer ${
                   activeImageIdx === i
-                    ? "bg-[#00E5FF] text-[#07090F] font-bold"
-                    : "bg-white/5 border border-white/15 text-white/75"
+                    ? "bg-[#FF2E7E] text-white"
+                    : "bg-white border border-[#141522]/15 text-[#4A4E69]"
                 }`}
               >
                 {isModelImage(img) ? "Model" : `0${i + 1}`}
@@ -252,21 +252,21 @@ export default function ProductCard({ product }: { product: Product }) {
 
         <div className="p-5 flex-1 flex flex-col justify-between gap-3">
           <div>
-            <div className="flex items-center justify-between text-[11px] font-mono text-[#00E5FF]">
+            <div className="flex items-center justify-between text-[11px] font-mono font-bold text-[#1D4ED8]">
               <span>{product.category?.name || "NEO-ATELIER"}</span>
-              <span className="inline-flex items-center gap-1 text-[#E6C17A]">
-                <Star className="w-3 h-3 fill-[#E6C17A]" /> {Number(product.rating).toFixed(1)}
+              <span className="inline-flex items-center gap-1 text-[#141522]">
+                <Star className="w-3 h-3 fill-[#FF2E7E] text-[#FF2E7E]" /> {Number(product.rating).toFixed(1)}
               </span>
             </div>
             <Link href={`/products/${product.slug}`}>
-              <h3 className="text-lg font-semibold mt-1 group-hover:text-[#00E5FF]">
+              <h3 className="text-lg font-bold mt-1 group-hover:text-[#FF2E7E]">
                 {product.name}
               </h3>
             </Link>
-            {product.subtitle && <p className="text-xs text-white/65 mt-0.5">{product.subtitle}</p>}
+            {product.subtitle && <p className="text-xs text-[#6B708A] mt-0.5">{product.subtitle}</p>}
           </div>
 
-          <div className="pt-3 border-t border-white/10 flex items-center justify-between">
+          <div className="pt-3 border-t border-[#141522]/10 flex items-center justify-between">
             <div className="flex gap-1.5">
               {product.variants?.slice(0, 5).map((v, idx) => (
                 <button
@@ -275,13 +275,13 @@ export default function ProductCard({ product }: { product: Product }) {
                   title={v.name}
                   onClick={() => handleSelectShade(idx)}
                   className={`w-4 h-4 rounded-full border cursor-pointer ${
-                    idx === selectedVariantIdx ? "ring-2 ring-[#00E5FF] scale-110" : "border-white/30"
+                    idx === selectedVariantIdx ? "ring-2 ring-[#FF2E7E] scale-110" : "border-black/20"
                   }`}
-                  style={{ backgroundColor: v.shade_hex || "#00E5FF" }}
+                  style={{ backgroundColor: v.shade_hex || "#FF2E7E" }}
                 />
               ))}
             </div>
-            <span className="text-base font-bold text-[#E6C17A]">{formatINR(effectivePrice)}</span>
+            <span className="text-base font-bold text-[#141522]">{formatINR(effectivePrice)}</span>
           </div>
         </div>
       </div>
@@ -376,8 +376,8 @@ export default function ProductCard({ product }: { product: Product }) {
     if (isBotanica) {
     if (isFuturistic) {
     return (
-      <div className="bg-[#0D111C] rounded-3xl border border-white/15 overflow-hidden flex flex-col group hover:border-[#00E5FF]/60 transition-all text-[#F4F7FB]">
-        <div className="relative aspect-[4/5] bg-[#07090F] overflow-hidden">
+      <div className="bg-white rounded-3xl border border-[#141522]/15 overflow-hidden flex flex-col group hover:border-[#FF2E7E] hover:shadow-xl transition-all text-[#141522]">
+        <div className="relative aspect-[4/5] bg-[#F5F2FC] overflow-hidden">
           <Link href={`/products/${product.slug}`} className="block w-full h-full">
             <ShadeProductVisual
               src={activeImg}
@@ -387,30 +387,30 @@ export default function ProductCard({ product }: { product: Product }) {
             />
           </Link>
           {product.badge && (
-            <span className="absolute top-4 left-4 px-3 py-1 rounded-full bg-[#00E5FF] text-[#07090F] text-[10px] font-bold uppercase tracking-wider z-10">
+            <span className="absolute top-4 left-4 px-3 py-1 rounded-full bg-[#FF2E7E] text-white text-[10px] font-bold uppercase tracking-wider z-10">
               {product.badge}
             </span>
           )}
           <button
             type="button"
             onClick={() => addItem(product, activeVariant, 1)}
-            className="absolute bottom-4 right-4 flex items-center gap-1.5 px-4 py-2.5 rounded-full bg-[#00E5FF] text-[#07090F] text-xs font-bold uppercase tracking-wider hover:bg-white transition-colors cursor-pointer z-10"
+            className="absolute bottom-4 right-4 flex items-center gap-1.5 px-4 py-2.5 rounded-full bg-[#1D4ED8] text-white text-xs font-bold uppercase tracking-wider hover:bg-[#FF2E7E] transition-colors cursor-pointer z-10 shadow-md"
           >
             <Plus className="w-3.5 h-3.5" /> Add
           </button>
         </div>
 
         {gallery.length > 1 && (
-          <div className="px-5 py-2.5 bg-[#07090F]/80 border-b border-white/10 flex items-center gap-1.5">
+          <div className="px-5 py-2.5 bg-[#FAF8FF] border-b border-[#141522]/10 flex items-center gap-1.5">
             {gallery.map((img, i) => (
               <button
                 key={img + i}
                 type="button"
                 onClick={() => setActiveImageIdx(i)}
-                className={`px-2.5 py-1 rounded-full text-[10px] font-mono uppercase cursor-pointer ${
+                className={`px-2.5 py-1 rounded-full text-[10px] font-mono font-bold uppercase cursor-pointer ${
                   activeImageIdx === i
-                    ? "bg-[#00E5FF] text-[#07090F] font-bold"
-                    : "bg-white/5 border border-white/15 text-white/75"
+                    ? "bg-[#FF2E7E] text-white"
+                    : "bg-white border border-[#141522]/15 text-[#4A4E69]"
                 }`}
               >
                 {isModelImage(img) ? "Model" : `0${i + 1}`}
@@ -421,21 +421,21 @@ export default function ProductCard({ product }: { product: Product }) {
 
         <div className="p-5 flex-1 flex flex-col justify-between gap-3">
           <div>
-            <div className="flex items-center justify-between text-[11px] font-mono text-[#00E5FF]">
+            <div className="flex items-center justify-between text-[11px] font-mono font-bold text-[#1D4ED8]">
               <span>{product.category?.name || "NEO-ATELIER"}</span>
-              <span className="inline-flex items-center gap-1 text-[#E6C17A]">
-                <Star className="w-3 h-3 fill-[#E6C17A]" /> {Number(product.rating).toFixed(1)}
+              <span className="inline-flex items-center gap-1 text-[#141522]">
+                <Star className="w-3 h-3 fill-[#FF2E7E] text-[#FF2E7E]" /> {Number(product.rating).toFixed(1)}
               </span>
             </div>
             <Link href={`/products/${product.slug}`}>
-              <h3 className="text-lg font-semibold mt-1 group-hover:text-[#00E5FF]">
+              <h3 className="text-lg font-bold mt-1 group-hover:text-[#FF2E7E]">
                 {product.name}
               </h3>
             </Link>
-            {product.subtitle && <p className="text-xs text-white/65 mt-0.5">{product.subtitle}</p>}
+            {product.subtitle && <p className="text-xs text-[#6B708A] mt-0.5">{product.subtitle}</p>}
           </div>
 
-          <div className="pt-3 border-t border-white/10 flex items-center justify-between">
+          <div className="pt-3 border-t border-[#141522]/10 flex items-center justify-between">
             <div className="flex gap-1.5">
               {product.variants?.slice(0, 5).map((v, idx) => (
                 <button
@@ -444,13 +444,13 @@ export default function ProductCard({ product }: { product: Product }) {
                   title={v.name}
                   onClick={() => handleSelectShade(idx)}
                   className={`w-4 h-4 rounded-full border cursor-pointer ${
-                    idx === selectedVariantIdx ? "ring-2 ring-[#00E5FF] scale-110" : "border-white/30"
+                    idx === selectedVariantIdx ? "ring-2 ring-[#FF2E7E] scale-110" : "border-black/20"
                   }`}
-                  style={{ backgroundColor: v.shade_hex || "#00E5FF" }}
+                  style={{ backgroundColor: v.shade_hex || "#FF2E7E" }}
                 />
               ))}
             </div>
-            <span className="text-base font-bold text-[#E6C17A]">{formatINR(effectivePrice)}</span>
+            <span className="text-base font-bold text-[#141522]">{formatINR(effectivePrice)}</span>
           </div>
         </div>
       </div>
@@ -542,8 +542,8 @@ export default function ProductCard({ product }: { product: Product }) {
 
   if (isFuturistic) {
     return (
-      <div className="bg-[#0D111C] rounded-3xl border border-white/15 overflow-hidden flex flex-col group hover:border-[#00E5FF]/60 transition-all text-[#F4F7FB]">
-        <div className="relative aspect-[4/5] bg-[#07090F] overflow-hidden">
+      <div className="bg-white rounded-3xl border border-[#141522]/15 overflow-hidden flex flex-col group hover:border-[#FF2E7E] hover:shadow-xl transition-all text-[#141522]">
+        <div className="relative aspect-[4/5] bg-[#F5F2FC] overflow-hidden">
           <Link href={`/products/${product.slug}`} className="block w-full h-full">
             <ShadeProductVisual
               src={activeImg}
@@ -553,30 +553,30 @@ export default function ProductCard({ product }: { product: Product }) {
             />
           </Link>
           {product.badge && (
-            <span className="absolute top-4 left-4 px-3 py-1 rounded-full bg-[#00E5FF] text-[#07090F] text-[10px] font-bold uppercase tracking-wider z-10">
+            <span className="absolute top-4 left-4 px-3 py-1 rounded-full bg-[#FF2E7E] text-white text-[10px] font-bold uppercase tracking-wider z-10">
               {product.badge}
             </span>
           )}
           <button
             type="button"
             onClick={() => addItem(product, activeVariant, 1)}
-            className="absolute bottom-4 right-4 flex items-center gap-1.5 px-4 py-2.5 rounded-full bg-[#00E5FF] text-[#07090F] text-xs font-bold uppercase tracking-wider hover:bg-white transition-colors cursor-pointer z-10"
+            className="absolute bottom-4 right-4 flex items-center gap-1.5 px-4 py-2.5 rounded-full bg-[#1D4ED8] text-white text-xs font-bold uppercase tracking-wider hover:bg-[#FF2E7E] transition-colors cursor-pointer z-10 shadow-md"
           >
             <Plus className="w-3.5 h-3.5" /> Add
           </button>
         </div>
 
         {gallery.length > 1 && (
-          <div className="px-5 py-2.5 bg-[#07090F]/80 border-b border-white/10 flex items-center gap-1.5">
+          <div className="px-5 py-2.5 bg-[#FAF8FF] border-b border-[#141522]/10 flex items-center gap-1.5">
             {gallery.map((img, i) => (
               <button
                 key={img + i}
                 type="button"
                 onClick={() => setActiveImageIdx(i)}
-                className={`px-2.5 py-1 rounded-full text-[10px] font-mono uppercase cursor-pointer ${
+                className={`px-2.5 py-1 rounded-full text-[10px] font-mono font-bold uppercase cursor-pointer ${
                   activeImageIdx === i
-                    ? "bg-[#00E5FF] text-[#07090F] font-bold"
-                    : "bg-white/5 border border-white/15 text-white/75"
+                    ? "bg-[#FF2E7E] text-white"
+                    : "bg-white border border-[#141522]/15 text-[#4A4E69]"
                 }`}
               >
                 {isModelImage(img) ? "Model" : `0${i + 1}`}
@@ -587,21 +587,21 @@ export default function ProductCard({ product }: { product: Product }) {
 
         <div className="p-5 flex-1 flex flex-col justify-between gap-3">
           <div>
-            <div className="flex items-center justify-between text-[11px] font-mono text-[#00E5FF]">
+            <div className="flex items-center justify-between text-[11px] font-mono font-bold text-[#1D4ED8]">
               <span>{product.category?.name || "NEO-ATELIER"}</span>
-              <span className="inline-flex items-center gap-1 text-[#E6C17A]">
-                <Star className="w-3 h-3 fill-[#E6C17A]" /> {Number(product.rating).toFixed(1)}
+              <span className="inline-flex items-center gap-1 text-[#141522]">
+                <Star className="w-3 h-3 fill-[#FF2E7E] text-[#FF2E7E]" /> {Number(product.rating).toFixed(1)}
               </span>
             </div>
             <Link href={`/products/${product.slug}`}>
-              <h3 className="text-lg font-semibold mt-1 group-hover:text-[#00E5FF]">
+              <h3 className="text-lg font-bold mt-1 group-hover:text-[#FF2E7E]">
                 {product.name}
               </h3>
             </Link>
-            {product.subtitle && <p className="text-xs text-white/65 mt-0.5">{product.subtitle}</p>}
+            {product.subtitle && <p className="text-xs text-[#6B708A] mt-0.5">{product.subtitle}</p>}
           </div>
 
-          <div className="pt-3 border-t border-white/10 flex items-center justify-between">
+          <div className="pt-3 border-t border-[#141522]/10 flex items-center justify-between">
             <div className="flex gap-1.5">
               {product.variants?.slice(0, 5).map((v, idx) => (
                 <button
@@ -610,13 +610,13 @@ export default function ProductCard({ product }: { product: Product }) {
                   title={v.name}
                   onClick={() => handleSelectShade(idx)}
                   className={`w-4 h-4 rounded-full border cursor-pointer ${
-                    idx === selectedVariantIdx ? "ring-2 ring-[#00E5FF] scale-110" : "border-white/30"
+                    idx === selectedVariantIdx ? "ring-2 ring-[#FF2E7E] scale-110" : "border-black/20"
                   }`}
-                  style={{ backgroundColor: v.shade_hex || "#00E5FF" }}
+                  style={{ backgroundColor: v.shade_hex || "#FF2E7E" }}
                 />
               ))}
             </div>
-            <span className="text-base font-bold text-[#E6C17A]">{formatINR(effectivePrice)}</span>
+            <span className="text-base font-bold text-[#141522]">{formatINR(effectivePrice)}</span>
           </div>
         </div>
       </div>
@@ -702,8 +702,8 @@ export default function ProductCard({ product }: { product: Product }) {
   if (isBotanica) {
     if (isFuturistic) {
     return (
-      <div className="bg-[#0D111C] rounded-3xl border border-white/15 overflow-hidden flex flex-col group hover:border-[#00E5FF]/60 transition-all text-[#F4F7FB]">
-        <div className="relative aspect-[4/5] bg-[#07090F] overflow-hidden">
+      <div className="bg-white rounded-3xl border border-[#141522]/15 overflow-hidden flex flex-col group hover:border-[#FF2E7E] hover:shadow-xl transition-all text-[#141522]">
+        <div className="relative aspect-[4/5] bg-[#F5F2FC] overflow-hidden">
           <Link href={`/products/${product.slug}`} className="block w-full h-full">
             <ShadeProductVisual
               src={activeImg}
@@ -713,30 +713,30 @@ export default function ProductCard({ product }: { product: Product }) {
             />
           </Link>
           {product.badge && (
-            <span className="absolute top-4 left-4 px-3 py-1 rounded-full bg-[#00E5FF] text-[#07090F] text-[10px] font-bold uppercase tracking-wider z-10">
+            <span className="absolute top-4 left-4 px-3 py-1 rounded-full bg-[#FF2E7E] text-white text-[10px] font-bold uppercase tracking-wider z-10">
               {product.badge}
             </span>
           )}
           <button
             type="button"
             onClick={() => addItem(product, activeVariant, 1)}
-            className="absolute bottom-4 right-4 flex items-center gap-1.5 px-4 py-2.5 rounded-full bg-[#00E5FF] text-[#07090F] text-xs font-bold uppercase tracking-wider hover:bg-white transition-colors cursor-pointer z-10"
+            className="absolute bottom-4 right-4 flex items-center gap-1.5 px-4 py-2.5 rounded-full bg-[#1D4ED8] text-white text-xs font-bold uppercase tracking-wider hover:bg-[#FF2E7E] transition-colors cursor-pointer z-10 shadow-md"
           >
             <Plus className="w-3.5 h-3.5" /> Add
           </button>
         </div>
 
         {gallery.length > 1 && (
-          <div className="px-5 py-2.5 bg-[#07090F]/80 border-b border-white/10 flex items-center gap-1.5">
+          <div className="px-5 py-2.5 bg-[#FAF8FF] border-b border-[#141522]/10 flex items-center gap-1.5">
             {gallery.map((img, i) => (
               <button
                 key={img + i}
                 type="button"
                 onClick={() => setActiveImageIdx(i)}
-                className={`px-2.5 py-1 rounded-full text-[10px] font-mono uppercase cursor-pointer ${
+                className={`px-2.5 py-1 rounded-full text-[10px] font-mono font-bold uppercase cursor-pointer ${
                   activeImageIdx === i
-                    ? "bg-[#00E5FF] text-[#07090F] font-bold"
-                    : "bg-white/5 border border-white/15 text-white/75"
+                    ? "bg-[#FF2E7E] text-white"
+                    : "bg-white border border-[#141522]/15 text-[#4A4E69]"
                 }`}
               >
                 {isModelImage(img) ? "Model" : `0${i + 1}`}
@@ -747,21 +747,21 @@ export default function ProductCard({ product }: { product: Product }) {
 
         <div className="p-5 flex-1 flex flex-col justify-between gap-3">
           <div>
-            <div className="flex items-center justify-between text-[11px] font-mono text-[#00E5FF]">
+            <div className="flex items-center justify-between text-[11px] font-mono font-bold text-[#1D4ED8]">
               <span>{product.category?.name || "NEO-ATELIER"}</span>
-              <span className="inline-flex items-center gap-1 text-[#E6C17A]">
-                <Star className="w-3 h-3 fill-[#E6C17A]" /> {Number(product.rating).toFixed(1)}
+              <span className="inline-flex items-center gap-1 text-[#141522]">
+                <Star className="w-3 h-3 fill-[#FF2E7E] text-[#FF2E7E]" /> {Number(product.rating).toFixed(1)}
               </span>
             </div>
             <Link href={`/products/${product.slug}`}>
-              <h3 className="text-lg font-semibold mt-1 group-hover:text-[#00E5FF]">
+              <h3 className="text-lg font-bold mt-1 group-hover:text-[#FF2E7E]">
                 {product.name}
               </h3>
             </Link>
-            {product.subtitle && <p className="text-xs text-white/65 mt-0.5">{product.subtitle}</p>}
+            {product.subtitle && <p className="text-xs text-[#6B708A] mt-0.5">{product.subtitle}</p>}
           </div>
 
-          <div className="pt-3 border-t border-white/10 flex items-center justify-between">
+          <div className="pt-3 border-t border-[#141522]/10 flex items-center justify-between">
             <div className="flex gap-1.5">
               {product.variants?.slice(0, 5).map((v, idx) => (
                 <button
@@ -770,13 +770,13 @@ export default function ProductCard({ product }: { product: Product }) {
                   title={v.name}
                   onClick={() => handleSelectShade(idx)}
                   className={`w-4 h-4 rounded-full border cursor-pointer ${
-                    idx === selectedVariantIdx ? "ring-2 ring-[#00E5FF] scale-110" : "border-white/30"
+                    idx === selectedVariantIdx ? "ring-2 ring-[#FF2E7E] scale-110" : "border-black/20"
                   }`}
-                  style={{ backgroundColor: v.shade_hex || "#00E5FF" }}
+                  style={{ backgroundColor: v.shade_hex || "#FF2E7E" }}
                 />
               ))}
             </div>
-            <span className="text-base font-bold text-[#E6C17A]">{formatINR(effectivePrice)}</span>
+            <span className="text-base font-bold text-[#141522]">{formatINR(effectivePrice)}</span>
           </div>
         </div>
       </div>
@@ -868,8 +868,8 @@ export default function ProductCard({ product }: { product: Product }) {
 
   if (isFuturistic) {
     return (
-      <div className="bg-[#0D111C] rounded-3xl border border-white/15 overflow-hidden flex flex-col group hover:border-[#00E5FF]/60 transition-all text-[#F4F7FB]">
-        <div className="relative aspect-[4/5] bg-[#07090F] overflow-hidden">
+      <div className="bg-white rounded-3xl border border-[#141522]/15 overflow-hidden flex flex-col group hover:border-[#FF2E7E] hover:shadow-xl transition-all text-[#141522]">
+        <div className="relative aspect-[4/5] bg-[#F5F2FC] overflow-hidden">
           <Link href={`/products/${product.slug}`} className="block w-full h-full">
             <ShadeProductVisual
               src={activeImg}
@@ -879,30 +879,30 @@ export default function ProductCard({ product }: { product: Product }) {
             />
           </Link>
           {product.badge && (
-            <span className="absolute top-4 left-4 px-3 py-1 rounded-full bg-[#00E5FF] text-[#07090F] text-[10px] font-bold uppercase tracking-wider z-10">
+            <span className="absolute top-4 left-4 px-3 py-1 rounded-full bg-[#FF2E7E] text-white text-[10px] font-bold uppercase tracking-wider z-10">
               {product.badge}
             </span>
           )}
           <button
             type="button"
             onClick={() => addItem(product, activeVariant, 1)}
-            className="absolute bottom-4 right-4 flex items-center gap-1.5 px-4 py-2.5 rounded-full bg-[#00E5FF] text-[#07090F] text-xs font-bold uppercase tracking-wider hover:bg-white transition-colors cursor-pointer z-10"
+            className="absolute bottom-4 right-4 flex items-center gap-1.5 px-4 py-2.5 rounded-full bg-[#1D4ED8] text-white text-xs font-bold uppercase tracking-wider hover:bg-[#FF2E7E] transition-colors cursor-pointer z-10 shadow-md"
           >
             <Plus className="w-3.5 h-3.5" /> Add
           </button>
         </div>
 
         {gallery.length > 1 && (
-          <div className="px-5 py-2.5 bg-[#07090F]/80 border-b border-white/10 flex items-center gap-1.5">
+          <div className="px-5 py-2.5 bg-[#FAF8FF] border-b border-[#141522]/10 flex items-center gap-1.5">
             {gallery.map((img, i) => (
               <button
                 key={img + i}
                 type="button"
                 onClick={() => setActiveImageIdx(i)}
-                className={`px-2.5 py-1 rounded-full text-[10px] font-mono uppercase cursor-pointer ${
+                className={`px-2.5 py-1 rounded-full text-[10px] font-mono font-bold uppercase cursor-pointer ${
                   activeImageIdx === i
-                    ? "bg-[#00E5FF] text-[#07090F] font-bold"
-                    : "bg-white/5 border border-white/15 text-white/75"
+                    ? "bg-[#FF2E7E] text-white"
+                    : "bg-white border border-[#141522]/15 text-[#4A4E69]"
                 }`}
               >
                 {isModelImage(img) ? "Model" : `0${i + 1}`}
@@ -913,21 +913,21 @@ export default function ProductCard({ product }: { product: Product }) {
 
         <div className="p-5 flex-1 flex flex-col justify-between gap-3">
           <div>
-            <div className="flex items-center justify-between text-[11px] font-mono text-[#00E5FF]">
+            <div className="flex items-center justify-between text-[11px] font-mono font-bold text-[#1D4ED8]">
               <span>{product.category?.name || "NEO-ATELIER"}</span>
-              <span className="inline-flex items-center gap-1 text-[#E6C17A]">
-                <Star className="w-3 h-3 fill-[#E6C17A]" /> {Number(product.rating).toFixed(1)}
+              <span className="inline-flex items-center gap-1 text-[#141522]">
+                <Star className="w-3 h-3 fill-[#FF2E7E] text-[#FF2E7E]" /> {Number(product.rating).toFixed(1)}
               </span>
             </div>
             <Link href={`/products/${product.slug}`}>
-              <h3 className="text-lg font-semibold mt-1 group-hover:text-[#00E5FF]">
+              <h3 className="text-lg font-bold mt-1 group-hover:text-[#FF2E7E]">
                 {product.name}
               </h3>
             </Link>
-            {product.subtitle && <p className="text-xs text-white/65 mt-0.5">{product.subtitle}</p>}
+            {product.subtitle && <p className="text-xs text-[#6B708A] mt-0.5">{product.subtitle}</p>}
           </div>
 
-          <div className="pt-3 border-t border-white/10 flex items-center justify-between">
+          <div className="pt-3 border-t border-[#141522]/10 flex items-center justify-between">
             <div className="flex gap-1.5">
               {product.variants?.slice(0, 5).map((v, idx) => (
                 <button
@@ -936,13 +936,13 @@ export default function ProductCard({ product }: { product: Product }) {
                   title={v.name}
                   onClick={() => handleSelectShade(idx)}
                   className={`w-4 h-4 rounded-full border cursor-pointer ${
-                    idx === selectedVariantIdx ? "ring-2 ring-[#00E5FF] scale-110" : "border-white/30"
+                    idx === selectedVariantIdx ? "ring-2 ring-[#FF2E7E] scale-110" : "border-black/20"
                   }`}
-                  style={{ backgroundColor: v.shade_hex || "#00E5FF" }}
+                  style={{ backgroundColor: v.shade_hex || "#FF2E7E" }}
                 />
               ))}
             </div>
-            <span className="text-base font-bold text-[#E6C17A]">{formatINR(effectivePrice)}</span>
+            <span className="text-base font-bold text-[#141522]">{formatINR(effectivePrice)}</span>
           </div>
         </div>
       </div>
